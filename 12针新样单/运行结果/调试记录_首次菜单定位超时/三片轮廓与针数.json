@@ -1,0 +1,2543 @@
+{
+  "source_sha256": "9728374ced64b405d64c7546fe6d25819a2cbbc414e862bf2504aecf92bdaee3",
+  "pixel_size": [
+    1177,
+    822
+  ],
+  "coordinates": "原图摆正显示，左上原点，box=[左,上,右,下]，顺序按织造由下向上。",
+  "header": {
+    "size": {
+      "value": "M",
+      "evidence": {
+        "text": "尺码 M",
+        "box": [
+          58,
+          92,
+          111,
+          114
+        ],
+        "origin": "OCR",
+        "confidence": 0.94978
+      }
+    },
+    "gauge": {
+      "value": 12,
+      "evidence": {
+        "text": "前后幅袖(针号：12针)",
+        "box": [
+          169,
+          128,
+          273,
+          144
+        ],
+        "origin": "OCR",
+        "confidence": 0.95122
+      }
+    },
+    "style": {
+      "value": null,
+      "evidence": null,
+      "candidates": []
+    },
+    "yarn": {
+      "value": null,
+      "evidence": null,
+      "candidates": []
+    },
+    "collar_needles": {
+      "value": 321,
+      "evidence": {
+        "text": "(1 条)领贴：开 321支 面1支包",
+        "box": [
+          375,
+          295,
+          575,
+          315
+        ],
+        "origin": "OCR",
+        "confidence": 0.94048
+      }
+    }
+  },
+  "pieces": {
+    "后片": {
+      "cast_on": {
+        "value": 299,
+        "evidence": {
+          "text": "后：开 299支 面1支包",
+          "box": [
+            411,
+            752,
+            553,
+            772
+          ],
+          "origin": "OCR",
+          "confidence": 0.92936
+        }
+      },
+      "edge_structure": {
+        "value": "1×1",
+        "evidence": {
+          "text": "脚:1x1 33 转",
+          "box": [
+            410,
+            717,
+            510,
+            737
+          ],
+          "origin": "OCR",
+          "confidence": 0.92992
+        }
+      },
+      "edge_turns": {
+        "value": 33,
+        "evidence": {
+          "text": "脚:1x1 33 转",
+          "box": [
+            410,
+            717,
+            510,
+            737
+          ],
+          "origin": "OCR",
+          "confidence": 0.92992
+        }
+      },
+      "body_turns": {
+        "value": 271,
+        "evidence": {
+          "text": "衫身共271转",
+          "box": [
+            420,
+            347,
+            519,
+            373
+          ],
+          "origin": "OCR",
+          "confidence": 0.99991
+        }
+      },
+      "body_structure": {
+        "value": "单边",
+        "evidence": {
+          "text": "衫身：单边",
+          "box": [
+            411,
+            697,
+            489,
+            720
+          ],
+          "origin": "OCR",
+          "confidence": 0.97872
+        }
+      },
+      "stage_table_bottom_to_top": [
+        {
+          "turns": 163,
+          "needles": 299,
+          "reference": {
+            "text": "163 299",
+            "box": [
+              336,
+              423,
+              397,
+              443
+            ],
+            "origin": "OCR",
+            "confidence": 0.98521
+          }
+        },
+        {
+          "turns": 27,
+          "needles": 239,
+          "reference": {
+            "text": "27 239",
+            "box": [
+              342,
+              404,
+              398,
+              425
+            ],
+            "origin": "OCR",
+            "confidence": 0.94718
+          }
+        },
+        {
+          "turns": 47,
+          "needles": 239,
+          "reference": {
+            "text": "47 239",
+            "box": [
+              342,
+              386,
+              398,
+              407
+            ],
+            "origin": "OCR",
+            "confidence": 0.95865
+          }
+        },
+        {
+          "turns": 19,
+          "needles": 239,
+          "reference": {
+            "text": "19 239",
+            "box": [
+              345,
+              370,
+              397,
+              388
+            ],
+            "origin": "OCR",
+            "confidence": 0.99389
+          }
+        },
+        {
+          "turns": 15,
+          "needles": 103,
+          "reference": {
+            "text": "15 103",
+            "box": [
+              344,
+              352,
+              399,
+              372
+            ],
+            "origin": "OCR",
+            "confidence": 0.9551
+          }
+        },
+        {
+          "turns": 9,
+          "needles": 103,
+          "reference": {
+            "text": "9 103",
+            "box": [
+              351,
+              336,
+              399,
+              354
+            ],
+            "origin": "OCR",
+            "confidence": 0.99072
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "开针对阶段栏",
+          "predicted": 299,
+          "observed": {
+            "value": 299,
+            "evidence": {
+              "text": "163 299",
+              "box": [
+                336,
+                423,
+                397,
+                443
+              ],
+              "origin": "OCR",
+              "confidence": 0.98521
+            }
+          },
+          "status": "一致"
+        },
+        {
+          "name": "夹位双侧收针",
+          "status": "一致",
+          "start": {
+            "value": 299,
+            "evidence": {
+              "text": "后：开 299支 面1支包",
+              "box": [
+                411,
+                752,
+                553,
+                772
+              ],
+              "origin": "OCR",
+              "confidence": 0.92936
+            }
+          },
+          "each_side_bind": {
+            "value": 9,
+            "evidence": {
+              "text": "两边各套针9支",
+              "box": [
+                411,
+                663,
+                520,
+                686
+              ],
+              "origin": "OCR",
+              "confidence": 0.99958
+            }
+          },
+          "steps_per_side": [
+            {
+              "interval": 2,
+              "sign": "-",
+              "needles_each_time": 3,
+              "repeats": 1,
+              "raw": {
+                "text": "2-3-1]",
+                "box": [
+                  411,
+                  628,
+                  472,
+                  649
+                ],
+                "origin": "OCR",
+                "confidence": 0.94283
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 2,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 1,
+              "raw": {
+                "text": "2-2-14支边)",
+                "box": [
+                  411,
+                  612,
+                  527,
+                  631
+                ],
+                "origin": "OCR",
+                "confidence": 0.99704
+              },
+              "parse_note": "OCR 将次数与支边宽度连写；以本页带括号的支边标注拆分，须与本段针数平衡交叉核对。"
+            },
+            {
+              "interval": 3,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 8,
+              "raw": {
+                "text": "3-2-8",
+                "box": [
+                  411,
+                  594,
+                  471,
+                  614
+                ],
+                "origin": "OCR",
+                "confidence": 0.99852
+              },
+              "parse_note": null
+            }
+          ],
+          "predicted": 239,
+          "observed": {
+            "value": 239,
+            "evidence": {
+              "text": "27 239",
+              "box": [
+                342,
+                404,
+                398,
+                425
+              ],
+              "origin": "OCR",
+              "confidence": 0.94718
+            }
+          },
+          "meaning": "到夹位后的片宽"
+        },
+        {
+          "name": "双肩停针分配",
+          "status": "一致",
+          "start": {
+            "value": 239,
+            "evidence": {
+              "text": "27 239",
+              "box": [
+                342,
+                404,
+                398,
+                425
+              ],
+              "origin": "OCR",
+              "confidence": 0.94718
+            }
+          },
+          "each_side_bind": null,
+          "steps_per_side": [
+            {
+              "interval": 1,
+              "sign": "-",
+              "needles_each_time": 4,
+              "repeats": 7,
+              "raw": {
+                "slot": "后肩",
+                "box": [
+                  413,
+                  542,
+                  473,
+                  560
+                ],
+                "crop": [
+                  415,
+                  545,
+                  460,
+                  560
+                ],
+                "text": "1-4-7",
+                "views": [
+                  {
+                    "method": "原色",
+                    "raw": "1 - 4 - 7",
+                    "score": 0.77277
+                  },
+                  {
+                    "method": "灰度",
+                    "raw": "1-4-7",
+                    "score": 0.87972
+                  },
+                  {
+                    "method": "彩色字缘",
+                    "raw": "1-4-7",
+                    "score": 0.93837
+                  },
+                  {
+                    "method": "去纯黑轮廓",
+                    "raw": "1 4.i",
+                    "score": 0.4249
+                  }
+                ],
+                "support": 3,
+                "confidence": 0.93837,
+                "origin": "局部OCR"
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 1,
+              "sign": "-",
+              "needles_each_time": 5,
+              "repeats": 8,
+              "raw": {
+                "text": "1 - 5 - 8",
+                "box": [
+                  414,
+                  525,
+                  470,
+                  542
+                ],
+                "origin": "OCR",
+                "confidence": 0.84854
+              },
+              "parse_note": null
+            }
+          ],
+          "predicted": 103,
+          "observed": {
+            "value": 103,
+            "evidence": {
+              "text": "15 103",
+              "box": [
+                344,
+                352,
+                399,
+                372
+              ],
+              "origin": "OCR",
+              "confidence": 0.9551
+            }
+          },
+          "meaning": "片宽按双肩暂时停针及中央针数分摊；此算式表示分配。"
+        },
+        {
+          "name": "领口中央向两侧分配",
+          "status": "一致",
+          "start": {
+            "value": 67,
+            "evidence": {
+              "text": "第7次停膊中停67支分边收领",
+              "box": [
+                414,
+                505,
+                613,
+                525
+              ],
+              "origin": "OCR",
+              "confidence": 0.99976
+            }
+          },
+          "each_side_bind": null,
+          "steps_per_side": [
+            {
+              "interval": 1,
+              "sign": "-",
+              "needles_each_time": 3,
+              "repeats": 2,
+              "raw": {
+                "slot": "后领",
+                "box": [
+                  521,
+                  448,
+                  579,
+                  468
+                ],
+                "crop": [
+                  523,
+                  453,
+                  575,
+                  466
+                ],
+                "text": "1-3-2",
+                "views": [
+                  {
+                    "method": "原色",
+                    "raw": "1 - 3 - 2-",
+                    "score": 0.88344
+                  },
+                  {
+                    "method": "灰度",
+                    "raw": "1-3-2-",
+                    "score": 0.99968
+                  },
+                  {
+                    "method": "彩色字缘",
+                    "raw": "1-3-2",
+                    "score": 0.99996
+                  },
+                  {
+                    "method": "去纯黑轮廓",
+                    "raw": "1-3-2",
+                    "score": 0.9999
+                  }
+                ],
+                "support": 2,
+                "confidence": 0.99996,
+                "origin": "局部OCR",
+                "original_ocr": "1-3 - 25"
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 1,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 6,
+              "raw": {
+                "text": "1-2-6-",
+                "box": [
+                  522,
+                  432,
+                  576,
+                  452
+                ],
+                "origin": "OCR",
+                "confidence": 0.99269
+              },
+              "parse_note": null
+            }
+          ],
+          "predicted": 103,
+          "observed": {
+            "value": 103,
+            "evidence": {
+              "text": "15 103",
+              "box": [
+                344,
+                352,
+                399,
+                372
+              ],
+              "origin": "OCR",
+              "confidence": 0.9551
+            }
+          },
+          "meaning": "中间针数加两侧收领／停针所占宽度，核对领口分配。"
+        }
+      ],
+      "chart_evidence_bottom_to_top": [
+        {
+          "text": "后：开 299支 面1支包",
+          "box": [
+            411,
+            752,
+            553,
+            772
+          ],
+          "origin": "OCR",
+          "confidence": 0.92936
+        },
+        {
+          "text": "结上梳，圆筒1转",
+          "box": [
+            430,
+            732,
+            553,
+            755
+          ],
+          "origin": "OCR",
+          "confidence": 0.99779
+        },
+        {
+          "text": "脚:1x1 33 转",
+          "box": [
+            410,
+            717,
+            510,
+            737
+          ],
+          "origin": "OCR",
+          "confidence": 0.92992
+        },
+        {
+          "text": "衫身：单边",
+          "box": [
+            411,
+            697,
+            489,
+            720
+          ],
+          "origin": "OCR",
+          "confidence": 0.97872
+        },
+        {
+          "text": "163 转",
+          "box": [
+            411,
+            679,
+            460,
+            703
+          ],
+          "origin": "OCR",
+          "confidence": 0.90007
+        },
+        {
+          "text": "两边各套针9支",
+          "box": [
+            411,
+            663,
+            520,
+            686
+          ],
+          "origin": "OCR",
+          "confidence": 0.99958
+        },
+        {
+          "text": "1转",
+          "box": [
+            412,
+            644,
+            446,
+            667
+          ],
+          "origin": "OCR",
+          "confidence": 0.9998
+        },
+        {
+          "text": "2-3-1]",
+          "box": [
+            411,
+            628,
+            472,
+            649
+          ],
+          "origin": "OCR",
+          "confidence": 0.94283
+        },
+        {
+          "text": "2-2-14支边)",
+          "box": [
+            411,
+            612,
+            527,
+            631
+          ],
+          "origin": "OCR",
+          "confidence": 0.99704
+        },
+        {
+          "text": "3-2-8",
+          "box": [
+            411,
+            594,
+            471,
+            614
+          ],
+          "origin": "OCR",
+          "confidence": 0.99852
+        },
+        {
+          "text": "47 转夹边1/2支扭叉",
+          "box": [
+            412,
+            576,
+            548,
+            596
+          ],
+          "origin": "OCR",
+          "confidence": 0.96028
+        },
+        {
+          "text": "19 转",
+          "box": [
+            411,
+            557,
+            452,
+            578
+          ],
+          "origin": "OCR",
+          "confidence": 0.90482
+        },
+        {
+          "slot": "后肩",
+          "box": [
+            413,
+            542,
+            473,
+            560
+          ],
+          "crop": [
+            415,
+            545,
+            460,
+            560
+          ],
+          "text": "1-4-7",
+          "views": [
+            {
+              "method": "原色",
+              "raw": "1 - 4 - 7",
+              "score": 0.77277
+            },
+            {
+              "method": "灰度",
+              "raw": "1-4-7",
+              "score": 0.87972
+            },
+            {
+              "method": "彩色字缘",
+              "raw": "1-4-7",
+              "score": 0.93837
+            },
+            {
+              "method": "去纯黑轮廓",
+              "raw": "1 4.i",
+              "score": 0.4249
+            }
+          ],
+          "support": 3,
+          "confidence": 0.93837,
+          "origin": "局部OCR"
+        },
+        {
+          "text": "1 - 5 - 8",
+          "box": [
+            414,
+            525,
+            470,
+            542
+          ],
+          "origin": "OCR",
+          "confidence": 0.84854
+        },
+        {
+          "text": "第7次停膊中停67支分边收领",
+          "box": [
+            414,
+            505,
+            613,
+            525
+          ],
+          "origin": "OCR",
+          "confidence": 0.99976
+        },
+        {
+          "text": "牧完花齐织1转",
+          "box": [
+            412,
+            485,
+            526,
+            509
+          ],
+          "origin": "OCR",
+          "confidence": 0.88883
+        }
+      ],
+      "turn_checks": {
+        "夹位收针段": {
+          "status": "条件吻合",
+          "predicted": 27,
+          "components": [
+            1,
+            0,
+            2,
+            24,
+            0
+          ],
+          "stage": {
+            "turns": 27,
+            "needles": 239,
+            "reference": {
+              "text": "27 239",
+              "box": [
+                342,
+                404,
+                398,
+                425
+              ],
+              "origin": "OCR",
+              "confidence": 0.94718
+            }
+          },
+          "first_straight": {
+            "text": "1转",
+            "box": [
+              412,
+              644,
+              446,
+              667
+            ],
+            "origin": "OCR",
+            "confidence": 0.9998
+          },
+          "last_straight": null,
+          "assumption": "第一组第一次动作发生在已标出的平织转；首组其余次数才按该组间隔计算。"
+        }
+      },
+      "neck_evidence": [
+        {
+          "text": "领：1转",
+          "box": [
+            503,
+            465,
+            555,
+            487
+          ],
+          "origin": "OCR",
+          "confidence": 0.93514
+        },
+        {
+          "slot": "后领",
+          "box": [
+            521,
+            448,
+            579,
+            468
+          ],
+          "crop": [
+            523,
+            453,
+            575,
+            466
+          ],
+          "text": "1-3-2",
+          "views": [
+            {
+              "method": "原色",
+              "raw": "1 - 3 - 2-",
+              "score": 0.88344
+            },
+            {
+              "method": "灰度",
+              "raw": "1-3-2-",
+              "score": 0.99968
+            },
+            {
+              "method": "彩色字缘",
+              "raw": "1-3-2",
+              "score": 0.99996
+            },
+            {
+              "method": "去纯黑轮廓",
+              "raw": "1-3-2",
+              "score": 0.9999
+            }
+          ],
+          "support": 2,
+          "confidence": 0.99996,
+          "origin": "局部OCR",
+          "original_ocr": "1-3 - 25"
+        },
+        {
+          "text": "1-2-6-",
+          "box": [
+            522,
+            432,
+            576,
+            452
+          ],
+          "origin": "OCR",
+          "confidence": 0.99269
+        },
+        {
+          "text": "齐织1转及",
+          "box": [
+            503,
+            413,
+            586,
+            433
+          ],
+          "origin": "OCR",
+          "confidence": 0.99992
+        },
+        {
+          "text": "领位间纱挑吼",
+          "box": [
+            502,
+            393,
+            603,
+            416
+          ],
+          "origin": "OCR",
+          "confidence": 0.9998
+        }
+      ],
+      "stage_turn_sum": {
+        "sum": 280,
+        "header": 271,
+        "status": "不可直接相加",
+        "note": "阶段栏逐行相加的独立检查。领部和肩部可能在同一转同时工作，不据此生成额外转数。"
+      }
+    },
+    "前片": {
+      "cast_on": {
+        "value": 309,
+        "evidence": {
+          "text": "前：开309支 面1支包",
+          "box": [
+            714,
+            753,
+            856,
+            773
+          ],
+          "origin": "OCR",
+          "confidence": 0.94276
+        }
+      },
+      "edge_structure": {
+        "value": "1×1",
+        "evidence": {
+          "text": "脚：1x1 33 转",
+          "box": [
+            712,
+            716,
+            815,
+            739
+          ],
+          "origin": "OCR",
+          "confidence": 0.89422
+        }
+      },
+      "edge_turns": {
+        "value": 33,
+        "evidence": {
+          "text": "脚：1x1 33 转",
+          "box": [
+            712,
+            716,
+            815,
+            739
+          ],
+          "origin": "OCR",
+          "confidence": 0.89422
+        }
+      },
+      "body_turns": {
+        "value": 273,
+        "evidence": {
+          "text": "衫身共273转",
+          "box": [
+            736,
+            346,
+            834,
+            369
+          ],
+          "origin": "OCR",
+          "confidence": 0.99988
+        }
+      },
+      "body_structure": {
+        "value": "单边",
+        "evidence": {
+          "text": "衫身：单边",
+          "box": [
+            729,
+            694,
+            805,
+            714
+          ],
+          "origin": "OCR",
+          "confidence": 0.98063
+        }
+      },
+      "stage_table_bottom_to_top": [
+        {
+          "turns": 163,
+          "needles": 309,
+          "reference": {
+            "text": "163 309",
+            "box": [
+              638,
+              499,
+              699,
+              519
+            ],
+            "origin": "OCR",
+            "confidence": 0.99156
+          }
+        },
+        {
+          "turns": 26,
+          "needles": 239,
+          "reference": {
+            "text": "26 239",
+            "box": [
+              642,
+              479,
+              700,
+              502
+            ],
+            "origin": "OCR",
+            "confidence": 0.99648
+          }
+        },
+        {
+          "turns": 46,
+          "needles": 239,
+          "reference": {
+            "text": "46 239",
+            "box": [
+              644,
+              462,
+              700,
+              483
+            ],
+            "origin": "OCR",
+            "confidence": 0.99598
+          }
+        },
+        {
+          "turns": 23,
+          "needles": 239,
+          "reference": {
+            "text": "23 239",
+            "box": [
+              645,
+              447,
+              699,
+              464
+            ],
+            "origin": "OCR",
+            "confidence": 0.99821
+          }
+        },
+        {
+          "turns": 15,
+          "needles": 103,
+          "reference": {
+            "text": "15 103",
+            "box": [
+              647,
+              429,
+              699,
+              447
+            ],
+            "origin": "OCR",
+            "confidence": 0.99094
+          }
+        },
+        {
+          "turns": 38,
+          "needles": 103,
+          "reference": {
+            "text": "38 103",
+            "box": [
+              645,
+              412,
+              699,
+              430
+            ],
+            "origin": "OCR",
+            "confidence": 0.9466
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "开针对阶段栏",
+          "predicted": 309,
+          "observed": {
+            "value": 309,
+            "evidence": {
+              "text": "163 309",
+              "box": [
+                638,
+                499,
+                699,
+                519
+              ],
+              "origin": "OCR",
+              "confidence": 0.99156
+            }
+          },
+          "status": "一致"
+        },
+        {
+          "name": "夹位双侧收针",
+          "status": "一致",
+          "start": {
+            "value": 309,
+            "evidence": {
+              "text": "前：开309支 面1支包",
+              "box": [
+                714,
+                753,
+                856,
+                773
+              ],
+              "origin": "OCR",
+              "confidence": 0.94276
+            }
+          },
+          "each_side_bind": {
+            "value": 7,
+            "evidence": {
+              "text": "两边各套针7支",
+              "box": [
+                729,
+                658,
+                835,
+                678
+              ],
+              "origin": "OCR",
+              "confidence": 0.99969
+            }
+          },
+          "steps_per_side": [
+            {
+              "interval": 2,
+              "sign": "-",
+              "needles_each_time": 3,
+              "repeats": 4,
+              "raw": {
+                "text": "2-3-4]",
+                "box": [
+                  728,
+                  623,
+                  787,
+                  644
+                ],
+                "origin": "OCR",
+                "confidence": 0.89786
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 2,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 5,
+              "raw": {
+                "text": "2-2-54支边)",
+                "box": [
+                  727,
+                  605,
+                  845,
+                  627
+                ],
+                "origin": "OCR",
+                "confidence": 0.99306
+              },
+              "parse_note": "OCR 将次数与支边宽度连写；以本页带括号的支边标注拆分，须与本段针数平衡交叉核对。"
+            },
+            {
+              "interval": 3,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 3,
+              "raw": {
+                "text": "3 -2 - 3",
+                "box": [
+                  729,
+                  590,
+                  785,
+                  608
+                ],
+                "origin": "OCR",
+                "confidence": 0.8504
+              },
+              "parse_note": null
+            }
+          ],
+          "predicted": 239,
+          "observed": {
+            "value": 239,
+            "evidence": {
+              "text": "26 239",
+              "box": [
+                642,
+                479,
+                700,
+                502
+              ],
+              "origin": "OCR",
+              "confidence": 0.99648
+            }
+          },
+          "meaning": "到夹位后的片宽"
+        },
+        {
+          "name": "双肩停针分配",
+          "status": "一致",
+          "start": {
+            "value": 239,
+            "evidence": {
+              "text": "26 239",
+              "box": [
+                642,
+                479,
+                700,
+                502
+              ],
+              "origin": "OCR",
+              "confidence": 0.99648
+            }
+          },
+          "each_side_bind": null,
+          "steps_per_side": [
+            {
+              "interval": 1,
+              "sign": "-",
+              "needles_each_time": 4,
+              "repeats": 7,
+              "raw": {
+                "slot": "前肩",
+                "box": [
+                  727,
+                  518,
+                  789,
+                  537
+                ],
+                "crop": [
+                  731,
+                  521,
+                  777,
+                  537
+                ],
+                "text": "1-4-7",
+                "views": [
+                  {
+                    "method": "原色",
+                    "raw": "1-4-7",
+                    "score": 0.99966
+                  },
+                  {
+                    "method": "灰度",
+                    "raw": "1-4-7",
+                    "score": 0.99946
+                  },
+                  {
+                    "method": "彩色字缘",
+                    "raw": "1-4-7",
+                    "score": 0.98314
+                  },
+                  {
+                    "method": "去纯黑轮廓",
+                    "raw": "í  4  i",
+                    "score": 0.52196
+                  }
+                ],
+                "support": 3,
+                "confidence": 0.99966,
+                "origin": "局部OCR",
+                "original_ocr": "1-4-75"
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 1,
+              "sign": "-",
+              "needles_each_time": 5,
+              "repeats": 8,
+              "raw": {
+                "text": "1-5-8",
+                "box": [
+                  715,
+                  499,
+                  792,
+                  522
+                ],
+                "origin": "OCR",
+                "confidence": 0.99732
+              },
+              "parse_note": null
+            }
+          ],
+          "predicted": 103,
+          "observed": {
+            "value": 103,
+            "evidence": {
+              "text": "15 103",
+              "box": [
+                647,
+                429,
+                699,
+                447
+              ],
+              "origin": "OCR",
+              "confidence": 0.99094
+            }
+          },
+          "meaning": "片宽按双肩暂时停针及中央针数分摊；此算式表示分配。"
+        },
+        {
+          "name": "领口中央向两侧分配",
+          "status": "一致",
+          "start": {
+            "value": 41,
+            "evidence": {
+              "text": "中落41支分边收领",
+              "box": [
+                730,
+                552,
+                860,
+                572
+              ],
+              "origin": "OCR",
+              "confidence": 0.99988
+            }
+          },
+          "each_side_bind": null,
+          "steps_per_side": [
+            {
+              "interval": 1,
+              "sign": "-",
+              "needles_each_time": 3,
+              "repeats": 3,
+              "raw": {
+                "text": "1-3-3(无边分两行收) 袖咀共33 转",
+                "box": [
+                  854,
+                  423,
+                  1106,
+                  444
+                ],
+                "origin": "OCR",
+                "confidence": 0.97283
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 1,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 5,
+              "raw": {
+                "text": "1-2-5",
+                "box": [
+                  855,
+                  408,
+                  913,
+                  426
+                ],
+                "origin": "OCR",
+                "confidence": 0.99955
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 2,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 2,
+              "raw": {
+                "text": "2-2-2(无边)",
+                "box": [
+                  852,
+                  388,
+                  959,
+                  411
+                ],
+                "origin": "OCR",
+                "confidence": 0.98514
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 3,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 4,
+              "raw": {
+                "slot": "前领",
+                "box": [
+                  851,
+                  370,
+                  912,
+                  390
+                ],
+                "crop": [
+                  855,
+                  376,
+                  902,
+                  391
+                ],
+                "text": "3-2-4",
+                "views": [
+                  {
+                    "method": "原色",
+                    "raw": "3 - 2 - 4",
+                    "score": 0.81758
+                  },
+                  {
+                    "method": "灰度",
+                    "raw": "3-2-4",
+                    "score": 0.99992
+                  },
+                  {
+                    "method": "彩色字缘",
+                    "raw": "3-2-4",
+                    "score": 0.96824
+                  },
+                  {
+                    "method": "去纯黑轮廓",
+                    "raw": "3.2-4",
+                    "score": 0.79868
+                  }
+                ],
+                "support": 3,
+                "confidence": 0.99992,
+                "origin": "局部OCR",
+                "original_ocr": "3-2-47"
+              },
+              "parse_note": null
+            }
+          ],
+          "predicted": 103,
+          "observed": {
+            "value": 103,
+            "evidence": {
+              "text": "15 103",
+              "box": [
+                647,
+                429,
+                699,
+                447
+              ],
+              "origin": "OCR",
+              "confidence": 0.99094
+            }
+          },
+          "meaning": "中间针数加两侧收领／停针所占宽度，核对领口分配。"
+        }
+      ],
+      "chart_evidence_bottom_to_top": [
+        {
+          "text": "前：开309支 面1支包",
+          "box": [
+            714,
+            753,
+            856,
+            773
+          ],
+          "origin": "OCR",
+          "confidence": 0.94276
+        },
+        {
+          "text": "结上梳，圆筒1转",
+          "box": [
+            735,
+            734,
+            857,
+            757
+          ],
+          "origin": "OCR",
+          "confidence": 0.99776
+        },
+        {
+          "text": "脚：1x1 33 转",
+          "box": [
+            712,
+            716,
+            815,
+            739
+          ],
+          "origin": "OCR",
+          "confidence": 0.89422
+        },
+        {
+          "text": "衫身：单边",
+          "box": [
+            729,
+            694,
+            805,
+            714
+          ],
+          "origin": "OCR",
+          "confidence": 0.98063
+        },
+        {
+          "text": "163 转",
+          "box": [
+            729,
+            676,
+            776,
+            697
+          ],
+          "origin": "OCR",
+          "confidence": 0.96653
+        },
+        {
+          "text": "两边各套针7支",
+          "box": [
+            729,
+            658,
+            835,
+            678
+          ],
+          "origin": "OCR",
+          "confidence": 0.99969
+        },
+        {
+          "text": "1转",
+          "box": [
+            728,
+            639,
+            763,
+            662
+          ],
+          "origin": "OCR",
+          "confidence": 0.99949
+        },
+        {
+          "text": "2-3-4]",
+          "box": [
+            728,
+            623,
+            787,
+            644
+          ],
+          "origin": "OCR",
+          "confidence": 0.89786
+        },
+        {
+          "text": "2-2-54支边)",
+          "box": [
+            727,
+            605,
+            845,
+            627
+          ],
+          "origin": "OCR",
+          "confidence": 0.99306
+        },
+        {
+          "text": "3 -2 - 3",
+          "box": [
+            729,
+            590,
+            785,
+            608
+          ],
+          "origin": "OCR",
+          "confidence": 0.8504
+        },
+        {
+          "text": "46 转夹边1/2支扭叉",
+          "box": [
+            729,
+            571,
+            865,
+            591
+          ],
+          "origin": "OCR",
+          "confidence": 0.96828
+        },
+        {
+          "text": "中落41支分边收领",
+          "box": [
+            730,
+            552,
+            860,
+            572
+          ],
+          "origin": "OCR",
+          "confidence": 0.99988
+        },
+        {
+          "text": "23 转",
+          "box": [
+            726,
+            534,
+            770,
+            555
+          ],
+          "origin": "OCR",
+          "confidence": 0.96405
+        },
+        {
+          "slot": "前肩",
+          "box": [
+            727,
+            518,
+            789,
+            537
+          ],
+          "crop": [
+            731,
+            521,
+            777,
+            537
+          ],
+          "text": "1-4-7",
+          "views": [
+            {
+              "method": "原色",
+              "raw": "1-4-7",
+              "score": 0.99966
+            },
+            {
+              "method": "灰度",
+              "raw": "1-4-7",
+              "score": 0.99946
+            },
+            {
+              "method": "彩色字缘",
+              "raw": "1-4-7",
+              "score": 0.98314
+            },
+            {
+              "method": "去纯黑轮廓",
+              "raw": "í  4  i",
+              "score": 0.52196
+            }
+          ],
+          "support": 3,
+          "confidence": 0.99966,
+          "origin": "局部OCR",
+          "original_ocr": "1-4-75"
+        },
+        {
+          "text": "1-5-8",
+          "box": [
+            715,
+            499,
+            792,
+            522
+          ],
+          "origin": "OCR",
+          "confidence": 0.99732
+        },
+        {
+          "text": "齐织1转",
+          "box": [
+            716,
+            483,
+            792,
+            504
+          ],
+          "origin": "OCR",
+          "confidence": 0.87122
+        }
+      ],
+      "turn_checks": {
+        "夹位收针段": {
+          "status": "条件吻合",
+          "predicted": 26,
+          "components": [
+            1,
+            6,
+            10,
+            9,
+            0
+          ],
+          "stage": {
+            "turns": 26,
+            "needles": 239,
+            "reference": {
+              "text": "26 239",
+              "box": [
+                642,
+                479,
+                700,
+                502
+              ],
+              "origin": "OCR",
+              "confidence": 0.99648
+            }
+          },
+          "first_straight": {
+            "text": "1转",
+            "box": [
+              728,
+              639,
+              763,
+              662
+            ],
+            "origin": "OCR",
+            "confidence": 0.99949
+          },
+          "last_straight": null,
+          "assumption": "第一组第一次动作发生在已标出的平织转；首组其余次数才按该组间隔计算。"
+        }
+      },
+      "neck_evidence": [
+        {
+          "text": "领：1转",
+          "box": [
+            835,
+            441,
+            887,
+            462
+          ],
+          "origin": "OCR",
+          "confidence": 0.90636
+        },
+        {
+          "text": "1-3-3(无边分两行收) 袖咀共33 转",
+          "box": [
+            854,
+            423,
+            1106,
+            444
+          ],
+          "origin": "OCR",
+          "confidence": 0.97283
+        },
+        {
+          "text": "1-2-5",
+          "box": [
+            855,
+            408,
+            913,
+            426
+          ],
+          "origin": "OCR",
+          "confidence": 0.99955
+        },
+        {
+          "text": "2-2-2(无边)",
+          "box": [
+            852,
+            388,
+            959,
+            411
+          ],
+          "origin": "OCR",
+          "confidence": 0.98514
+        },
+        {
+          "slot": "前领",
+          "box": [
+            851,
+            370,
+            912,
+            390
+          ],
+          "crop": [
+            855,
+            376,
+            902,
+            391
+          ],
+          "text": "3-2-4",
+          "views": [
+            {
+              "method": "原色",
+              "raw": "3 - 2 - 4",
+              "score": 0.81758
+            },
+            {
+              "method": "灰度",
+              "raw": "3-2-4",
+              "score": 0.99992
+            },
+            {
+              "method": "彩色字缘",
+              "raw": "3-2-4",
+              "score": 0.96824
+            },
+            {
+              "method": "去纯黑轮廓",
+              "raw": "3.2-4",
+              "score": 0.79868
+            }
+          ],
+          "support": 3,
+          "confidence": 0.99992,
+          "origin": "局部OCR",
+          "original_ocr": "3-2-47"
+        },
+        {
+          "text": "14 转",
+          "box": [
+            841,
+            353,
+            895,
+            373
+          ],
+          "origin": "OCR",
+          "confidence": 0.91936
+        }
+      ],
+      "stage_turn_sum": {
+        "sum": 311,
+        "header": 273,
+        "status": "不可直接相加",
+        "note": "阶段栏逐行相加的独立检查。领部和肩部可能在同一转同时工作，不据此生成额外转数。"
+      }
+    },
+    "袖片": {
+      "cast_on": {
+        "value": 163,
+        "evidence": {
+          "text": "袖：开163支面1支包",
+          "box": [
+            988,
+            750,
+            1131,
+            770
+          ],
+          "origin": "OCR",
+          "confidence": 0.98948
+        }
+      },
+      "edge_structure": {
+        "value": "1×1",
+        "evidence": {
+          "text": "脚：1x1 33 转",
+          "box": [
+            988,
+            713,
+            1090,
+            736
+          ],
+          "origin": "OCR",
+          "confidence": 0.9298
+        }
+      },
+      "edge_turns": {
+        "value": 33,
+        "evidence": {
+          "text": "脚：1x1 33 转",
+          "box": [
+            988,
+            713,
+            1090,
+            736
+          ],
+          "origin": "OCR",
+          "confidence": 0.9298
+        }
+      },
+      "body_turns": {
+        "value": 246,
+        "evidence": {
+          "text": "袖身共246转",
+          "box": [
+            1019,
+            441,
+            1113,
+            460
+          ],
+          "origin": "OCR",
+          "confidence": 0.99931
+        }
+      },
+      "body_structure": {
+        "value": "单边",
+        "evidence": {
+          "text": "袖身：单边",
+          "box": [
+            1007,
+            687,
+            1083,
+            707
+          ],
+          "origin": "OCR",
+          "confidence": 0.97953
+        }
+      },
+      "stage_table_bottom_to_top": [
+        {
+          "turns": 159,
+          "needles": 213,
+          "reference": {
+            "text": "159 213",
+            "box": [
+              1074,
+              405,
+              1135,
+              425
+            ],
+            "origin": "OCR",
+            "confidence": 0.94163
+          }
+        },
+        {
+          "turns": 16,
+          "needles": 213,
+          "reference": {
+            "text": "16 213",
+            "box": [
+              1082,
+              387,
+              1135,
+              405
+            ],
+            "origin": "OCR",
+            "confidence": 0.97924
+          }
+        },
+        {
+          "turns": 71,
+          "needles": 47,
+          "reference": {
+            "text": "71 47",
+            "box": [
+              1081,
+              370,
+              1129,
+              388
+            ],
+            "origin": "OCR",
+            "confidence": 0.95781
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "袖身双侧加针",
+          "status": "一致",
+          "start": {
+            "value": 163,
+            "evidence": {
+              "text": "袖：开163支面1支包",
+              "box": [
+                988,
+                750,
+                1131,
+                770
+              ],
+              "origin": "OCR",
+              "confidence": 0.98948
+            }
+          },
+          "each_side_bind": null,
+          "steps_per_side": [
+            {
+              "interval": 6,
+              "sign": "+",
+              "needles_each_time": 1,
+              "repeats": 16,
+              "raw": {
+                "text": "6 + 1 + 16",
+                "box": [
+                  1005,
+                  653,
+                  1074,
+                  673
+                ],
+                "origin": "OCR",
+                "confidence": 0.8433
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 7,
+              "sign": "+",
+              "needles_each_time": 1,
+              "repeats": 9,
+              "raw": {
+                "text": "7 + 1 + 9",
+                "box": [
+                  1005,
+                  634,
+                  1067,
+                  654
+                ],
+                "origin": "OCR",
+                "confidence": 0.85524
+              },
+              "parse_note": null
+            }
+          ],
+          "predicted": 213,
+          "observed": {
+            "value": 213,
+            "evidence": {
+              "text": "159 213",
+              "box": [
+                1074,
+                405,
+                1135,
+                425
+              ],
+              "origin": "OCR",
+              "confidence": 0.94163
+            }
+          },
+          "meaning": "首行阶段表列加针完成后的宽度。"
+        },
+        {
+          "name": "袖身直织段保留宽度",
+          "predicted": 213,
+          "observed": {
+            "value": 213,
+            "evidence": {
+              "text": "16 213",
+              "box": [
+                1082,
+                387,
+                1135,
+                405
+              ],
+              "origin": "OCR",
+              "confidence": 0.97924
+            }
+          },
+          "status": "一致"
+        },
+        {
+          "name": "袖山双侧收针",
+          "status": "一致",
+          "start": {
+            "value": 213,
+            "evidence": {
+              "text": "16 213",
+              "box": [
+                1082,
+                387,
+                1135,
+                405
+              ],
+              "origin": "OCR",
+              "confidence": 0.97924
+            }
+          },
+          "each_side_bind": {
+            "value": 9,
+            "evidence": {
+              "text": "两边各套针9支",
+              "box": [
+                1006,
+                598,
+                1114,
+                620
+              ],
+              "origin": "OCR",
+              "confidence": 0.99965
+            }
+          },
+          "steps_per_side": [
+            {
+              "interval": 3,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 3,
+              "raw": {
+                "text": "3-2-3",
+                "box": [
+                  1005,
+                  564,
+                  1061,
+                  585
+                ],
+                "origin": "OCR",
+                "confidence": 0.99907
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 2,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 27,
+              "raw": {
+                "text": "2-2-27(4支边)",
+                "box": [
+                  1004,
+                  543,
+                  1137,
+                  569
+                ],
+                "origin": "OCR",
+                "confidence": 0.94755
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 2,
+              "sign": "-",
+              "needles_each_time": 3,
+              "repeats": 2,
+              "raw": {
+                "text": "2-3-2",
+                "box": [
+                  1005,
+                  530,
+                  1060,
+                  547
+                ],
+                "origin": "OCR",
+                "confidence": 0.99988
+              },
+              "parse_note": null
+            },
+            {
+              "interval": 1,
+              "sign": "-",
+              "needles_each_time": 2,
+              "repeats": 4,
+              "raw": {
+                "slot": "袖山",
+                "box": [
+                  1006,
+                  511,
+                  1100,
+                  532
+                ],
+                "crop": [
+                  1007,
+                  515,
+                  1056,
+                  531
+                ],
+                "text": "1-2-4",
+                "views": [
+                  {
+                    "method": "原色",
+                    "raw": "X-2-4",
+                    "score": 0.88078
+                  },
+                  {
+                    "method": "灰度",
+                    "raw": "X-2 -4",
+                    "score": 0.82898
+                  },
+                  {
+                    "method": "彩色字缘",
+                    "raw": "1-2-4",
+                    "score": 0.96228
+                  },
+                  {
+                    "method": "去纯黑轮廓",
+                    "raw": "1-2-4",
+                    "score": 0.70771
+                  }
+                ],
+                "support": 2,
+                "confidence": 0.96228,
+                "origin": "局部OCR",
+                "original_ocr": "-2-4 (无边)"
+              },
+              "parse_note": null
+            }
+          ],
+          "predicted": 47,
+          "observed": {
+            "value": 47,
+            "evidence": {
+              "text": "71 47",
+              "box": [
+                1081,
+                370,
+                1129,
+                388
+              ],
+              "origin": "OCR",
+              "confidence": 0.95781
+            }
+          },
+          "meaning": "到袖山顶宽度"
+        }
+      ],
+      "chart_evidence_bottom_to_top": [
+        {
+          "text": "袖：开163支面1支包",
+          "box": [
+            988,
+            750,
+            1131,
+            770
+          ],
+          "origin": "OCR",
+          "confidence": 0.98948
+        },
+        {
+          "text": "结上梳，圆筒1转",
+          "box": [
+            1010,
+            731,
+            1132,
+            754
+          ],
+          "origin": "OCR",
+          "confidence": 0.99697
+        },
+        {
+          "text": "脚：1x1 33 转",
+          "box": [
+            988,
+            713,
+            1090,
+            736
+          ],
+          "origin": "OCR",
+          "confidence": 0.9298
+        },
+        {
+          "text": "袖身：单边",
+          "box": [
+            1007,
+            687,
+            1083,
+            707
+          ],
+          "origin": "OCR",
+          "confidence": 0.97953
+        },
+        {
+          "text": "6转",
+          "box": [
+            1004,
+            668,
+            1041,
+            690
+          ],
+          "origin": "OCR",
+          "confidence": 0.99996
+        },
+        {
+          "text": "6 + 1 + 16",
+          "box": [
+            1005,
+            653,
+            1074,
+            673
+          ],
+          "origin": "OCR",
+          "confidence": 0.8433
+        },
+        {
+          "text": "7 + 1 + 9",
+          "box": [
+            1005,
+            634,
+            1067,
+            654
+          ],
+          "origin": "OCR",
+          "confidence": 0.85524
+        },
+        {
+          "text": "16转",
+          "box": [
+            1006,
+            615,
+            1046,
+            637
+          ],
+          "origin": "OCR",
+          "confidence": 0.99992
+        },
+        {
+          "text": "两边各套针9支",
+          "box": [
+            1006,
+            598,
+            1114,
+            620
+          ],
+          "origin": "OCR",
+          "confidence": 0.99965
+        },
+        {
+          "text": "1转",
+          "box": [
+            1006,
+            579,
+            1041,
+            602
+          ],
+          "origin": "OCR",
+          "confidence": 0.87416
+        },
+        {
+          "text": "3-2-3",
+          "box": [
+            1005,
+            564,
+            1061,
+            585
+          ],
+          "origin": "OCR",
+          "confidence": 0.99907
+        },
+        {
+          "text": "2-2-27(4支边)",
+          "box": [
+            1004,
+            543,
+            1137,
+            569
+          ],
+          "origin": "OCR",
+          "confidence": 0.94755
+        },
+        {
+          "text": "2-3-2",
+          "box": [
+            1005,
+            530,
+            1060,
+            547
+          ],
+          "origin": "OCR",
+          "confidence": 0.99988
+        },
+        {
+          "slot": "袖山",
+          "box": [
+            1006,
+            511,
+            1100,
+            532
+          ],
+          "crop": [
+            1007,
+            515,
+            1056,
+            531
+          ],
+          "text": "1-2-4",
+          "views": [
+            {
+              "method": "原色",
+              "raw": "X-2-4",
+              "score": 0.88078
+            },
+            {
+              "method": "灰度",
+              "raw": "X-2 -4",
+              "score": 0.82898
+            },
+            {
+              "method": "彩色字缘",
+              "raw": "1-2-4",
+              "score": 0.96228
+            },
+            {
+              "method": "去纯黑轮廓",
+              "raw": "1-2-4",
+              "score": 0.70771
+            }
+          ],
+          "support": 2,
+          "confidence": 0.96228,
+          "origin": "局部OCR",
+          "original_ocr": "-2-4 (无边)"
+        },
+        {
+          "text": "2转",
+          "box": [
+            1004,
+            492,
+            1044,
+            514
+          ],
+          "origin": "OCR",
+          "confidence": 0.98992
+        },
+        {
+          "text": "中挑孔",
+          "box": [
+            1006,
+            475,
+            1060,
+            497
+          ],
+          "origin": "OCR",
+          "confidence": 0.99976
+        },
+        {
+          "text": "袖身共246转",
+          "box": [
+            1019,
+            441,
+            1113,
+            460
+          ],
+          "origin": "OCR",
+          "confidence": 0.99931
+        }
+      ],
+      "turn_checks": {
+        "袖身加针段": {
+          "status": "条件吻合",
+          "predicted": 159,
+          "components": [
+            6,
+            90,
+            63,
+            0
+          ],
+          "stage": {
+            "turns": 159,
+            "needles": 213,
+            "reference": {
+              "text": "159 213",
+              "box": [
+                1074,
+                405,
+                1135,
+                425
+              ],
+              "origin": "OCR",
+              "confidence": 0.94163
+            }
+          },
+          "first_straight": {
+            "text": "6转",
+            "box": [
+              1004,
+              668,
+              1041,
+              690
+            ],
+            "origin": "OCR",
+            "confidence": 0.99996
+          },
+          "last_straight": null,
+          "assumption": "第一组第一次动作发生在已标出的平织转；首组其余次数才按该组间隔计算。"
+        },
+        "袖山段": {
+          "status": "条件吻合",
+          "predicted": 71,
+          "components": [
+            1,
+            6,
+            54,
+            4,
+            4,
+            2
+          ],
+          "stage": {
+            "turns": 71,
+            "needles": 47,
+            "reference": {
+              "text": "71 47",
+              "box": [
+                1081,
+                370,
+                1129,
+                388
+              ],
+              "origin": "OCR",
+              "confidence": 0.95781
+            }
+          },
+          "first_straight": {
+            "text": "1转",
+            "box": [
+              1006,
+              579,
+              1041,
+              602
+            ],
+            "origin": "OCR",
+            "confidence": 0.87416
+          },
+          "last_straight": {
+            "text": "2转",
+            "box": [
+              1004,
+              492,
+              1044,
+              514
+            ],
+            "origin": "OCR",
+            "confidence": 0.98992
+          },
+          "assumption": "第一组第一次动作发生在已标出的平织转；首组其余次数才按该组间隔计算。"
+        }
+      },
+      "stage_turn_sum": {
+        "sum": 246,
+        "header": 246,
+        "status": "一致",
+        "note": "阶段栏逐行相加的独立检查。领部和肩部可能在同一转同时工作，不据此生成额外转数。"
+      }
+    }
+  },
+  "review_flags": [
+    "生产编号未填，不能建立款号。",
+    "毛料未注明，纱线、度目和分配仍需确认。",
+    "后片 阶段转数有重叠或另行标注，不能简单相加。",
+    "前片 阶段转数有重叠或另行标注，不能简单相加。",
+    "后领位间纱旁另有数字标注，与中央针数的具体关系需人工确定。",
+    "领贴间纱的数段和 V 记号可定位，V 的针法含义须由制版师确认。",
+    "夹边扭叉、套针、停针顺序及起底罗纹的恒强动作设置需单独核对。",
+    "后领位旁的数字标注及后肩齐织行的首字需看原图复核；局部公式通过针数核验仅用于已映射的工艺。"
+  ],
+  "terms": {
+    "p-q-r": "三个数分别是间隔、每次每侧针数和次数。须按所在部位区别收针、加针及停针。",
+    "两边各套针": "此处按两侧各移出相同数量计入针数平衡。实际翻、套动作须由工艺指定。",
+    "停针": "保留对应线圈，退出该段同时编织的针位。停针数量不能直接当作已经收掉的针数。",
+    "齐织": "直织相应转数；是否带上此前停针按该段流程核对。",
+    "支边／无边": "图注的收边方式。括号内支边宽度不重复计入每次收针数。",
+    "圆筒、结上梳、面1支包": "底部起口细节，在逐行证据中保留供恒强起底模块匹配。",
+    "转": "纸单工艺单位，编译行数还与机型系统数、针法、起底及停针相关。"
+  },
+  "neck_position_annotation": [
+    {
+      "text": "领位间纱挑吼",
+      "box": [
+        502,
+        393,
+        603,
+        416
+      ],
+      "origin": "OCR",
+      "confidence": 0.9998
+    }
+  ],
+  "collar_spacing": {
+    "numbers": [
+      71,
+      47,
+      71,
+      24,
+      79,
+      24
+    ],
+    "number_sum": 316,
+    "v_count": 5,
+    "cast_on": {
+      "value": 321,
+      "evidence": {
+        "text": "(1 条)领贴：开 321支 面1支包",
+        "box": [
+          375,
+          295,
+          575,
+          315
+        ],
+        "origin": "OCR",
+        "confidence": 0.94048
+      }
+    },
+    "raw": {
+      "text": "71 v 47 v 71 v 24 v 79 v 24, 间纱完",
+      "box": [
+        383,
+        172,
+        591,
+        192
+      ],
+      "origin": "OCR",
+      "confidence": 0.94432
+    },
+    "status": "V记号的针位含义待核，未生成动作。"
+  }
+}

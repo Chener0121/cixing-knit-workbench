@@ -1,0 +1,130 @@
+{
+  "stage": "完成",
+  "started": "2026-12-02T09:02:10+08:00",
+  "image": "E:\\cixingzb\\a258ed7290a38f8959e4950139363eee.png",
+  "image_sha256": "9728374ced64b405d64c7546fe6d25819a2cbbc414e862bf2504aecf92bdaee3",
+  "local_rows_accepted": 6,
+  "review_source": null,
+  "manual_lines": 0,
+  "ocr_lines": 154,
+  "review_flags": [
+    "生产编号未填，不能建立款号。",
+    "毛料未注明，纱线、度目和分配仍需确认。",
+    "后片 阶段转数有重叠或另行标注，不能简单相加。",
+    "前片 阶段转数有重叠或另行标注，不能简单相加。",
+    "后领位间纱旁另有数字标注，与中央针数的具体关系需人工确定。",
+    "领贴间纱的数段和 V 记号可定位，V 的针法含义须由制版师确认。",
+    "夹边扭叉、套针、停针顺序及起底罗纹的恒强动作设置需单独核对。",
+    "后领位旁的数字标注及后肩齐织行的首字需看原图复核；局部公式通过针数核验仅用于已映射的工艺。"
+  ],
+  "cxc": [
+    {
+      "file": "前片_309针_235转至开领前239针.CXC",
+      "piece": "前片",
+      "start_needles": 309,
+      "edge_turns": 33,
+      "body_schedule_turns": 235.0,
+      "neck_schedule_turns": 0.0,
+      "end_allocated_needles": 239,
+      "bytes": 15726,
+      "sha256": "2f523671c5640d84bc663dd6057a6de0d321b9ea1d8226f0e09815d9acc6f420"
+    },
+    {
+      "file": "前片_309针_273转_肩领同步待核.CXC",
+      "piece": "前片",
+      "start_needles": 309,
+      "edge_turns": 33,
+      "body_schedule_turns": 273.0,
+      "neck_schedule_turns": 38.0,
+      "end_allocated_needles": 103,
+      "bytes": 15726,
+      "sha256": "6a2ba0684f430dc2aee023de1b39557b032a9df80fcb5ba9e910912eb32b412e"
+    },
+    {
+      "file": "后片_299针_256转至停肩前239针.CXC",
+      "piece": "后片",
+      "start_needles": 299,
+      "edge_turns": 33,
+      "body_schedule_turns": 256.0,
+      "neck_schedule_turns": 0.0,
+      "end_allocated_needles": 239,
+      "bytes": 15726,
+      "sha256": "adced2008fdea3d47ab00edb67182ed2b063106f63a8dd4af43a69f9f41ddf46"
+    },
+    {
+      "file": "后片_299针_271转_肩领同步待核.CXC",
+      "piece": "后片",
+      "start_needles": 299,
+      "edge_turns": 33,
+      "body_schedule_turns": 271.0,
+      "neck_schedule_turns": 9.0,
+      "end_allocated_needles": 103,
+      "bytes": 15726,
+      "sha256": "0ca330aff21a5e55163688efb34cc3addae1bcd7c88a198b3fc458df49512273"
+    },
+    {
+      "file": "袖片_163针_246转至袖山顶47针.CXC",
+      "piece": "袖片",
+      "start_needles": 163,
+      "edge_turns": 33,
+      "body_schedule_turns": 246.0,
+      "neck_schedule_turns": 0.0,
+      "end_allocated_needles": 47,
+      "bytes": 15726,
+      "sha256": "372b433e3c0c6491777193c68f66f8f8b11435c73d19150d9f083fa2509b1700"
+    }
+  ],
+  "pds_batch": {
+    "status": "三片已保存并回读",
+    "selected": [
+      "前片_309针_273转_肩领同步待核.CXC",
+      "后片_299针_271转_肩领同步待核.CXC",
+      "袖片_163针_246转至袖山顶47针.CXC"
+    ],
+    "saved": [
+      {
+        "file": "M_12针_前片_肩领试制.pds",
+        "cxc": "前片_309针_273转_肩领同步待核.CXC",
+        "source_rows": 756,
+        "source_cells": 199034,
+        "max_width": 310,
+        "opening_width_present": 309,
+        "function_rows": 756,
+        "compiled_pat_rows": 0,
+        "has_hcd": false,
+        "sha256": "38a1565a34c2a7e5d08c8d22bc468d5a1fa1d1f2457ebbcb8040dbff2e3152fc"
+      },
+      {
+        "file": "M_12针_后片_肩领试制.pds",
+        "cxc": "后片_299针_271转_肩领同步待核.CXC",
+        "source_rows": 756,
+        "source_cells": 197953,
+        "max_width": 300,
+        "opening_width_present": 299,
+        "function_rows": 756,
+        "compiled_pat_rows": 0,
+        "has_hcd": false,
+        "sha256": "6f2e706c44febe681dd3b96bb66d0d26f6e0c34c9fc85c8f5e47c58df5d83d87"
+      },
+      {
+        "file": "M_12针_袖片.pds",
+        "cxc": "袖片_163针_246转至袖山顶47针.CXC",
+        "source_rows": 704,
+        "source_cells": 112001,
+        "max_width": 214,
+        "opening_width_present": 163,
+        "function_rows": 704,
+        "compiled_pat_rows": 0,
+        "has_hcd": false,
+        "sha256": "8f2ec2a4542c196dadbd6191ee1ed4e682237b54cf16c49919386b0b18a35a1a"
+      }
+    ],
+    "executable": "E:\\HENGQIANG\\HQPDS16\\HxPDS.exe",
+    "exe_sha256": "1e00fa52ac9060aeba3d215d297c5a5a9d3f3af1dfa2113d58397697fa669de1",
+    "pid": 31328,
+    "hwnd": "0xc0bd0",
+    "launched": false,
+    "current_piece": null
+  },
+  "finished": "2026-12-02T09:02:50+08:00"
+}

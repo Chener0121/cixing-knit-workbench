@@ -1,0 +1,79 @@
+{
+  "stage": "恒强逐片建板与针格回读",
+  "started": "2026-12-02T08:59:15+08:00",
+  "image": "C:\\Users\\0616\\AppData\\Local\\Temp\\codex-clipboard-32e96b42-5f94-4496-8594-2866725efe63.png",
+  "image_sha256": "9728374ced64b405d64c7546fe6d25819a2cbbc414e862bf2504aecf92bdaee3",
+  "local_rows_accepted": 6,
+  "review_source": null,
+  "manual_lines": 0,
+  "ocr_lines": 154,
+  "review_flags": [
+    "生产编号未填，不能建立款号。",
+    "毛料未注明，纱线、度目和分配仍需确认。",
+    "后片 阶段转数有重叠或另行标注，不能简单相加。",
+    "前片 阶段转数有重叠或另行标注，不能简单相加。",
+    "后领位间纱旁另有数字标注，与中央针数的具体关系需人工确定。",
+    "领贴间纱的数段和 V 记号可定位，V 的针法含义须由制版师确认。",
+    "夹边扭叉、套针、停针顺序及起底罗纹的恒强动作设置需单独核对。",
+    "后领位旁的数字标注及后肩齐织行的首字需看原图复核；局部公式通过针数核验仅用于已映射的工艺。"
+  ],
+  "cxc": [
+    {
+      "file": "前片_309针_235转至开领前239针.CXC",
+      "piece": "前片",
+      "start_needles": 309,
+      "edge_turns": 33,
+      "body_schedule_turns": 235.0,
+      "neck_schedule_turns": 0.0,
+      "end_allocated_needles": 239,
+      "bytes": 15726,
+      "sha256": "2f523671c5640d84bc663dd6057a6de0d321b9ea1d8226f0e09815d9acc6f420"
+    },
+    {
+      "file": "前片_309针_273转_肩领同步待核.CXC",
+      "piece": "前片",
+      "start_needles": 309,
+      "edge_turns": 33,
+      "body_schedule_turns": 273.0,
+      "neck_schedule_turns": 38.0,
+      "end_allocated_needles": 103,
+      "bytes": 15726,
+      "sha256": "6a2ba0684f430dc2aee023de1b39557b032a9df80fcb5ba9e910912eb32b412e"
+    },
+    {
+      "file": "后片_299针_256转至停肩前239针.CXC",
+      "piece": "后片",
+      "start_needles": 299,
+      "edge_turns": 33,
+      "body_schedule_turns": 256.0,
+      "neck_schedule_turns": 0.0,
+      "end_allocated_needles": 239,
+      "bytes": 15726,
+      "sha256": "adced2008fdea3d47ab00edb67182ed2b063106f63a8dd4af43a69f9f41ddf46"
+    },
+    {
+      "file": "后片_299针_271转_肩领同步待核.CXC",
+      "piece": "后片",
+      "start_needles": 299,
+      "edge_turns": 33,
+      "body_schedule_turns": 271.0,
+      "neck_schedule_turns": 9.0,
+      "end_allocated_needles": 103,
+      "bytes": 15726,
+      "sha256": "0ca330aff21a5e55163688efb34cc3addae1bcd7c88a198b3fc458df49512273"
+    },
+    {
+      "file": "袖片_163针_246转至袖山顶47针.CXC",
+      "piece": "袖片",
+      "start_needles": 163,
+      "edge_turns": 33,
+      "body_schedule_turns": 246.0,
+      "neck_schedule_turns": 0.0,
+      "end_allocated_needles": 47,
+      "bytes": 15726,
+      "sha256": "372b433e3c0c6491777193c68f66f8f8b11435c73d19150d9f083fa2509b1700"
+    }
+  ],
+  "error": "等候「加载菜单或工艺单文件窗口」超时。工艺单 [起底板 / 加丝 / 大身对称 / 领子对称 / 保留花样 / 保留引塔夏 / 保留功能线 / 保留度目图 / 保留IC/IJ色码 / 圆领底拆行 / V领拆行 / V领引塔夏]  已完成项目与当前片可查 C:\\Users\\0616\\Documents\\慈星制版试制\\12针新样单\\运行结果\\本机全流程验证\\PDS\\三片导出进度.json",
+  "finished": "2026-12-02T08:59:40+08:00"
+}

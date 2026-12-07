@@ -1,0 +1,17 @@
+{
+  "status": "中止",
+  "selected": [
+    "前片_309针_273转_肩领同步待核.CXC",
+    "后片_299针_271转_肩领同步待核.CXC",
+    "袖片_163针_246转至袖山顶47针.CXC"
+  ],
+  "saved": [],
+  "compile_requested": true,
+  "executable": "E:\\HENGQIANG\\HQPDS16\\HxPDS.exe",
+  "exe_sha256": "1e00fa52ac9060aeba3d215d297c5a5a9d3f3af1dfa2113d58397697fa669de1",
+  "pid": 39112,
+  "hwnd": "0x1b0952",
+  "launched": false,
+  "current_piece": "前片",
+  "error": "工艺单打开前活动画板发生变化，已停止。"
+}

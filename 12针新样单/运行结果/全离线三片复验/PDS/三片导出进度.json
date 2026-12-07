@@ -1,0 +1,120 @@
+{
+  "status": "三片已编译并核验",
+  "selected": [
+    "前片_309针_273转_肩领同步待核.CXC",
+    "后片_299针_271转_肩领同步待核.CXC",
+    "袖片_163针_246转至袖山顶47针.CXC"
+  ],
+  "saved": [
+    {
+      "file": "M_12针_前片_肩领试制.pds",
+      "cxc": "前片_309针_273转_肩领同步待核.CXC",
+      "source_rows": 828,
+      "source_cells": 200958,
+      "max_width": 310,
+      "opening_width_present": 309,
+      "function_rows": 828,
+      "compiled_pat_rows": 1079,
+      "has_hcd": true,
+      "sha256": "36b23ac4eb18bc214dd558eb64e69f001640b0a53741e83540aee01bb056bb93",
+      "compile_status": "已编译并核验",
+      "compile_report": "前片_编译报告.json",
+      "compile_summary": {
+        "warning_lines": 0,
+        "error_lines": 0,
+        "long_yarn_lines": 0,
+        "carrier_not_home_lines": 0,
+        "review_lines": [],
+        "review_line_count": 0,
+        "carriage_rows": 880,
+        "pattern_rows": 1077,
+        "width": 312,
+        "time": "2026.12.02 11:17:57",
+        "hcd_file": "M_12针_前片_肩领试制.HCD",
+        "hcd_bytes": 126628,
+        "hcd_sha256": "8607f0872ba7155827ea820c260c1c1290996e530d70c8487817a61dcb3526cf"
+      }
+    },
+    {
+      "file": "M_12针_后片_肩领试制.pds",
+      "cxc": "后片_299针_271转_肩领同步待核.CXC",
+      "source_rows": 770,
+      "source_cells": 200017,
+      "max_width": 300,
+      "opening_width_present": 299,
+      "function_rows": 770,
+      "compiled_pat_rows": 957,
+      "has_hcd": true,
+      "sha256": "3bae45bacaef2059cb2f8d1443dd393f46197128e6ac661d6b48565b97c8a805",
+      "compile_status": "已编译并核验",
+      "compile_report": "后片_编译报告.json",
+      "compile_summary": {
+        "warning_lines": 0,
+        "error_lines": 0,
+        "long_yarn_lines": 0,
+        "carrier_not_home_lines": 0,
+        "review_lines": [],
+        "review_line_count": 0,
+        "carriage_rows": 814,
+        "pattern_rows": 955,
+        "width": 302,
+        "time": "2026.12.02 11:18:20",
+        "hcd_file": "M_12针_后片_肩领试制.HCD",
+        "hcd_bytes": 117136,
+        "hcd_sha256": "236dec510a144386b08ded76a9290900fcba52b9924ed290e0549fc73f6c4492"
+      }
+    },
+    {
+      "file": "M_12针_袖片.pds",
+      "cxc": "袖片_163针_246转至袖山顶47针.CXC",
+      "source_rows": 704,
+      "source_cells": 112001,
+      "max_width": 214,
+      "opening_width_present": 163,
+      "function_rows": 704,
+      "compiled_pat_rows": 1035,
+      "has_hcd": true,
+      "sha256": "93413eea3f6715d89b626bf1bd9af912d6ccb45730abd28d1c05c4e71e69b2e5",
+      "compile_status": "已编译并核验",
+      "compile_report": "袖片_编译报告.json",
+      "compile_summary": {
+        "warning_lines": 0,
+        "error_lines": 0,
+        "long_yarn_lines": 0,
+        "carrier_not_home_lines": 0,
+        "review_lines": [],
+        "review_line_count": 0,
+        "carriage_rows": 848,
+        "pattern_rows": 1033,
+        "width": 216,
+        "time": "2026.12.02 11:18:40",
+        "hcd_file": "M_12针_袖片.HCD",
+        "hcd_bytes": 132256,
+        "hcd_sha256": "f4dac4d021e51d96d090c5d82c2baf270515bee81c292d6f3cd14319b487f617"
+      }
+    }
+  ],
+  "executable": "E:\\HENGQIANG\\HQPDS16\\HxPDS.exe",
+  "exe_sha256": "1e00fa52ac9060aeba3d215d297c5a5a9d3f3af1dfa2113d58397697fa669de1",
+  "compile_requested": true,
+  "pid": 42812,
+  "hwnd": "0xc0948",
+  "launched": true,
+  "sessions": [
+    {
+      "pid": 42812,
+      "hwnd": "0xc0948",
+      "launched": true
+    }
+  ],
+  "current_piece": null,
+  "target_absent_before": true,
+  "recoverable_exit": false,
+  "compile_totals": {
+    "warning_lines": 0,
+    "error_lines": 0,
+    "long_yarn_lines": 0,
+    "carrier_not_home_lines": 0,
+    "review_line_count": 0
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "stage": "恒强逐片建板、编译与回读",
+  "started": "2026-12-02T11:10:18+08:00",
+  "image": "C:\\Users\\0616\\AppData\\Local\\Temp\\codex-clipboard-32e96b42-5f94-4496-8594-2866725efe63.png",
+  "image_sha256": "9728374ced64b405d64c7546fe6d25819a2cbbc414e862bf2504aecf92bdaee3",
+  "local_rows_accepted": 6,
+  "review_source": null,
+  "manual_lines": 0,
+  "ocr_lines": 154,
+  "review_flags": [
+    "生产编号未填，不能建立款号。",
+    "毛料未注明，纱线、度目和分配仍需确认。",
+    "后片 阶段转数有重叠或另行标注，不能简单相加。",
+    "前片 阶段转数有重叠或另行标注，不能简单相加。",
+    "后领位间纱旁另有数字标注，与中央针数的具体关系需人工确定。",
+    "领贴间纱的数段和 V 记号可定位，V 的针法含义须由制版师确认。",
+    "夹边扭叉、套针、停针顺序及起底罗纹的恒强动作设置需单独核对。",
+    "后领位旁的数字标注及后肩齐织行的首字需看原图复核；局部公式通过针数核验仅用于已映射的工艺。"
+  ],
+  "cxc": [
+    {
+      "file": "前片_309针_235转至开领前239针.CXC",
+      "piece": "前片",
+      "start_needles": 309,
+      "edge_turns": 33,
+      "body_schedule_turns": 235.0,
+      "neck_schedule_turns": 0.0,
+      "end_allocated_needles": 239,
+      "bytes": 15726,
+      "sha256": "2f523671c5640d84bc663dd6057a6de0d321b9ea1d8226f0e09815d9acc6f420"
+    },
+    {
+      "file": "前片_309针_273转_肩领同步待核.CXC",
+      "piece": "前片",
+      "start_needles": 309,
+      "edge_turns": 33,
+      "body_schedule_turns": 273.0,
+      "neck_schedule_turns": 38.0,
+      "end_allocated_needles": 103,
+      "bytes": 15726,
+      "sha256": "04ca634a4ccbc4ce4c72d5127cdd5bdf741232ee069956ebf1379ebef91f7ccf"
+    },
+    {
+      "file": "后片_299针_256转至停肩前239针.CXC",
+      "piece": "后片",
+      "start_needles": 299,
+      "edge_turns": 33,
+      "body_schedule_turns": 256.0,
+      "neck_schedule_turns": 0.0,
+      "end_allocated_needles": 239,
+      "bytes": 15726,
+      "sha256": "adced2008fdea3d47ab00edb67182ed2b063106f63a8dd4af43a69f9f41ddf46"
+    },
+    {
+      "file": "后片_299针_271转_肩领同步待核.CXC",
+      "piece": "后片",
+      "start_needles": 299,
+      "edge_turns": 33,
+      "body_schedule_turns": 271.0,
+      "neck_schedule_turns": 9.0,
+      "end_allocated_needles": 103,
+      "bytes": 15726,
+      "sha256": "86cfe942bf77aed1a2b88b90becd5f45858fb9e70cfa53ffd07e42f7b60bed55"
+    },
+    {
+      "file": "袖片_163针_246转至袖山顶47针.CXC",
+      "piece": "袖片",
+      "start_needles": 163,
+      "edge_turns": 33,
+      "body_schedule_turns": 246.0,
+      "neck_schedule_turns": 0.0,
+      "end_allocated_needles": 47,
+      "bytes": 15726,
+      "sha256": "372b433e3c0c6491777193c68f66f8f8b11435c73d19150d9f083fa2509b1700"
+    }
+  ],
+  "pds_batch": {
+    "status": "中止",
+    "selected": [
+      "前片_309针_273转_肩领同步待核.CXC",
+      "后片_299针_271转_肩领同步待核.CXC",
+      "袖片_163针_246转至袖山顶47针.CXC"
+    ],
+    "saved": [
+      {
+        "file": "M_12针_前片_肩领试制.pds",
+        "cxc": "前片_309针_273转_肩领同步待核.CXC",
+        "source_rows": 828,
+        "source_cells": 200958,
+        "max_width": 310,
+        "opening_width_present": 309,
+        "function_rows": 828,
+        "compiled_pat_rows": 1079,
+        "has_hcd": true,
+        "sha256": "a554ee830341bd020e882609561b9a836684cbb36b127aa5316851bf2e73b08b",
+        "compile_status": "已编译并核验",
+        "compile_report": "前片_编译报告.json",
+        "compile_summary": {
+          "warning_lines": 0,
+          "error_lines": 0,
+          "long_yarn_lines": 0,
+          "carrier_not_home_lines": 0,
+          "review_lines": [],
+          "review_line_count": 0,
+          "carriage_rows": 880,
+          "pattern_rows": 1077,
+          "width": 312,
+          "time": "2026.12.02 11:10:44",
+          "hcd_file": "M_12针_前片_肩领试制.HCD",
+          "hcd_bytes": 126628,
+          "hcd_sha256": "0f662e8c39e35db9df7f32c5ceeabf95f2ccd36b327fb0b83cbf3c84ccf2d522"
+        }
+      },
+      {
+        "file": "M_12针_后片_肩领试制.pds",
+        "cxc": "后片_299针_271转_肩领同步待核.CXC",
+        "source_rows": 770,
+        "source_cells": 200017,
+        "max_width": 300,
+        "opening_width_present": 299,
+        "function_rows": 770,
+        "compiled_pat_rows": 957,
+        "has_hcd": true,
+        "sha256": "8c028d85f82e29db18cba8aaab9b155bcb26e97c8db25f146b4acd2ac17e9b10",
+        "compile_status": "已编译并核验",
+        "compile_report": "后片_编译报告.json",
+        "compile_summary": {
+          "warning_lines": 0,
+          "error_lines": 0,
+          "long_yarn_lines": 0,
+          "carrier_not_home_lines": 0,
+          "review_lines": [],
+          "review_line_count": 0,
+          "carriage_rows": 814,
+          "pattern_rows": 955,
+          "width": 302,
+          "time": "2026.12.02 11:11:05",
+          "hcd_file": "M_12针_后片_肩领试制.HCD",
+          "hcd_bytes": 117136,
+          "hcd_sha256": "41427271ad9d0c6273dda0641e71e6b2a3f9e182b5e84bfce9e0f1e8cc156474"
+        }
+      }
+    ],
+    "compile_requested": true,
+    "executable": "E:\\HENGQIANG\\HQPDS16\\HxPDS.exe",
+    "exe_sha256": "1e00fa52ac9060aeba3d215d297c5a5a9d3f3af1dfa2113d58397697fa669de1",
+    "pid": 39112,
+    "hwnd": "0x1b0952",
+    "launched": false,
+    "current_piece": "袖片",
+    "error": "等候「恒强写出 OLE/PDS 并关闭另存对话框」超时。当前无标准对话框"
+  },
+  "error": "等候「恒强写出 OLE/PDS 并关闭另存对话框」超时。当前无标准对话框  已完成项目与当前片可查 C:\\Users\\0616\\Documents\\慈星制版试制\\12针新样单\\运行结果\\三片编译核验\\PDS\\三片导出进度.json",
+  "finished": "2026-12-02T11:11:46+08:00"
+}

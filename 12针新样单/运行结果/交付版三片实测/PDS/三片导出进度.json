@@ -1,0 +1,177 @@
+{
+  "status": "三片已编译并核验",
+  "selected": [
+    "前片_309针_273转_肩领同步待核.CXC",
+    "后片_299针_271转_肩领同步待核.CXC",
+    "袖片_163针_246转至袖山顶47针.CXC"
+  ],
+  "saved": [
+    {
+      "file": "M_12针_前片_肩领试制.pds",
+      "cxc": "前片_309针_273转_肩领同步待核.CXC",
+      "source_rows": 828,
+      "source_cells": 200958,
+      "max_width": 310,
+      "opening_width_present": 309,
+      "function_rows": 828,
+      "compiled_pat_rows": 1079,
+      "has_hcd": true,
+      "sha256": "272a609cd6cf055195c5f5dc4e2f5c1a3816171061b1e720ff342f8addd925f4",
+      "compile_status": "已编译并核验",
+      "compile_report": "前片_编译报告.json",
+      "compile_summary": {
+        "warning_lines": 0,
+        "error_lines": 0,
+        "long_yarn_lines": 0,
+        "carrier_not_home_lines": 0,
+        "review_lines": [],
+        "review_line_count": 0,
+        "carriage_rows": 880,
+        "pattern_rows": 1077,
+        "width": 312,
+        "time": "2026.12.02 11:20:58",
+        "hcd_file": "M_12针_前片_肩领试制.HCD",
+        "hcd_bytes": 126628,
+        "hcd_sha256": "46b75641f64a003ff0fe0bce118f7b62c329b0c6b7f29ed8e4143d06b796857d"
+      },
+      "operating_sha256": {
+        "KNIT": "7884c9a171b077e0737fef63c49c7901038cdfefd55bc4193188f47f2f334d76",
+        "INTARSIA": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "FUNC_LINE": "1ae72d8b008560b1afbe7b13df19e929fea64b2eeb6f7f38557f050e527907a0",
+        "JACQUARD": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "REGION": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "YARN": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "STITCH": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "ADDYARN": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "FBA": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "SORT": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "PAT": "af06aa9f1589bf8011df2cd2c8e26eb118fd8528a5ca15f3979bd872ee3caded",
+        "machine_yarn_cxc_and_compile_options": "4f6666c9cb4b74ea49ecaf543c05a9ac3d77f885161fc0f38e76bf5b7c19e7f2"
+      },
+      "container_finalization": {
+        "before_sha256": "a886c60b671c0a86f2697eb0963c92ab53afcda7442aa31b42abc1b9cc08344d",
+        "after_sha256": "272a609cd6cf055195c5f5dc4e2f5c1a3816171061b1e720ff342f8addd925f4",
+        "check": "十一层逐格数据及工艺设置相同；已编译件另核同名 HCD 及完整报告。"
+      }
+    },
+    {
+      "file": "M_12针_后片_肩领试制.pds",
+      "cxc": "后片_299针_271转_肩领同步待核.CXC",
+      "source_rows": 770,
+      "source_cells": 200017,
+      "max_width": 300,
+      "opening_width_present": 299,
+      "function_rows": 770,
+      "compiled_pat_rows": 957,
+      "has_hcd": true,
+      "sha256": "928c7b03260810db393ac75e39399253aa1c91d94429ecae5dbe98064a887d93",
+      "compile_status": "已编译并核验",
+      "compile_report": "后片_编译报告.json",
+      "compile_summary": {
+        "warning_lines": 0,
+        "error_lines": 0,
+        "long_yarn_lines": 0,
+        "carrier_not_home_lines": 0,
+        "review_lines": [],
+        "review_line_count": 0,
+        "carriage_rows": 814,
+        "pattern_rows": 955,
+        "width": 302,
+        "time": "2026.12.02 11:21:21",
+        "hcd_file": "M_12针_后片_肩领试制.HCD",
+        "hcd_bytes": 117136,
+        "hcd_sha256": "8db72674c821f0729ca21ae780fcbcdb42c48762c6c13abae45294b5971d45e5"
+      },
+      "operating_sha256": {
+        "KNIT": "3b2c77e9538fb42d4936c5ac50177a953c80fa5bf49be1ebb425a5c60631ce68",
+        "INTARSIA": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "FUNC_LINE": "2746a322e8e940bffa0956199bbf8fee02dddbd2ce3b33da06dfc49abfafd1bc",
+        "JACQUARD": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "REGION": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "YARN": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "STITCH": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "ADDYARN": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "FBA": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "SORT": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "PAT": "30c6cea8c318919d4ef34dbca194ada36a75a49078dc11bb1a0afe937d53e724",
+        "machine_yarn_cxc_and_compile_options": "4f6666c9cb4b74ea49ecaf543c05a9ac3d77f885161fc0f38e76bf5b7c19e7f2"
+      },
+      "container_finalization": {
+        "before_sha256": "f0a929824ac6b4429529290496d838b66a3bf38544d1b2a676cd962b862b066c",
+        "after_sha256": "928c7b03260810db393ac75e39399253aa1c91d94429ecae5dbe98064a887d93",
+        "check": "十一层逐格数据及工艺设置相同；已编译件另核同名 HCD 及完整报告。"
+      }
+    },
+    {
+      "file": "M_12针_袖片.pds",
+      "cxc": "袖片_163针_246转至袖山顶47针.CXC",
+      "source_rows": 704,
+      "source_cells": 112001,
+      "max_width": 214,
+      "opening_width_present": 163,
+      "function_rows": 704,
+      "compiled_pat_rows": 1035,
+      "has_hcd": true,
+      "sha256": "19fb5fbc9065aec10f86e553ba8bd60b3f636c925782d465c02668d3078cfd00",
+      "compile_status": "已编译并核验",
+      "compile_report": "袖片_编译报告.json",
+      "compile_summary": {
+        "warning_lines": 0,
+        "error_lines": 0,
+        "long_yarn_lines": 0,
+        "carrier_not_home_lines": 0,
+        "review_lines": [],
+        "review_line_count": 0,
+        "carriage_rows": 848,
+        "pattern_rows": 1033,
+        "width": 216,
+        "time": "2026.12.02 11:21:42",
+        "hcd_file": "M_12针_袖片.HCD",
+        "hcd_bytes": 132256,
+        "hcd_sha256": "b4e30412ccf6f0f4c9a3b3bf97ed7d94584f350fa8b66225e7655393a3dbb353"
+      },
+      "operating_sha256": {
+        "KNIT": "2ba34154abe475816f2e7a2eed42f6f3aed599d4bd50b0b44de0a526dcb61d01",
+        "INTARSIA": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "FUNC_LINE": "49f8fbc22053b0dae22dab270bcc4600d2eedee2aa8d88fd3c6cd8d7405d6dbd",
+        "JACQUARD": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "REGION": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "YARN": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "STITCH": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "ADDYARN": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "FBA": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "SORT": "86939db7803de3db4cd13461197595b43cd08734ba85c1b5b4f4ec238e0bcc9a",
+        "PAT": "c597049c298ab6e70df7c0adb5a2bf70b19bef4ddfd24d6bd32e6a360277bea5",
+        "machine_yarn_cxc_and_compile_options": "4f6666c9cb4b74ea49ecaf543c05a9ac3d77f885161fc0f38e76bf5b7c19e7f2"
+      },
+      "container_finalization": {
+        "before_sha256": "39ded4cc395cd972f53b8d43843d138b727d3c9cb227af2e1445411052ec89ee",
+        "after_sha256": "19fb5fbc9065aec10f86e553ba8bd60b3f636c925782d465c02668d3078cfd00",
+        "check": "十一层逐格数据及工艺设置相同；已编译件另核同名 HCD 及完整报告。"
+      }
+    }
+  ],
+  "executable": "E:\\HENGQIANG\\HQPDS16\\HxPDS.exe",
+  "exe_sha256": "1e00fa52ac9060aeba3d215d297c5a5a9d3f3af1dfa2113d58397697fa669de1",
+  "compile_requested": true,
+  "pid": 42812,
+  "hwnd": "0xc0948",
+  "launched": false,
+  "sessions": [
+    {
+      "pid": 42812,
+      "hwnd": "0xc0948",
+      "launched": false
+    }
+  ],
+  "current_piece": null,
+  "target_absent_before": true,
+  "recoverable_exit": false,
+  "compile_totals": {
+    "warning_lines": 0,
+    "error_lines": 0,
+    "long_yarn_lines": 0,
+    "carrier_not_home_lines": 0,
+    "review_line_count": 0
+  }
+}

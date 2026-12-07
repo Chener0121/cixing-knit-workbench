@@ -1,0 +1,74 @@
+{
+  "profile_key": "h3_7g52_trial",
+  "profile_label": "恒强 H3 · 7 针/寸 · 52 英寸 · 三系统无起底板（数字试制）",
+  "completed": true,
+  "files": [
+    {
+      "part": "front",
+      "name": "前片_数字试制.pds",
+      "path": "C:\\Users\\0616\\Documents\\慈星制版试制\\本地制版工作台\\出样\\iwxi7rl6\\PDS\\前片_数字试制.pds",
+      "bytes": 512000,
+      "sha256": "73b32f277dda98a76dc109794e472301a8dd5c9901b3976e44860e4a2883d34a",
+      "cxc_sha256": "4be996ab69d1be9128c7ec0167a697173d6967c444f7e833de8853a077cbd7bd",
+      "knit_sha256": "a7b6a380ff32aa96ef22069d8c8c2347020544c7574851dc91169686e7c0e3d8",
+      "function_sha256": "8bb8a0fe5d0322af3e5f5e21ffd9d411563de13be904b7e93907398791054abc",
+      "closed_verified": true,
+      "needles": 332,
+      "turns": 33.0,
+      "body_turns": 259.0,
+      "source_rows": 792,
+      "source_cells": 209659,
+      "max_span": 333,
+      "machine": {
+        "针床英寸": 52,
+        "针号": 7,
+        "系统数": 3
+      }
+    },
+    {
+      "part": "back",
+      "name": "后片_数字试制.pds",
+      "path": "C:\\Users\\0616\\Documents\\慈星制版试制\\本地制版工作台\\出样\\iwxi7rl6\\PDS\\后片_数字试制.pds",
+      "bytes": 516096,
+      "sha256": "2bbf01da0bf6a781e10837891ec966e7821f20290b0493b53c7dab6664fbeb61",
+      "cxc_sha256": "6b1ea34f8fc247d0ff15a25b7d387b3faa744280bdef546b4da5f4db2eb543fa",
+      "knit_sha256": "51dc591c6e12fd8591f28dbe4f0c89b658d8d2e97a7c9753419cdcb7d5cc3c0e",
+      "function_sha256": "5e06182384467b2f0d317a345ef39a79e6fea5700db180af4582da7241679635",
+      "closed_verified": true,
+      "needles": 332,
+      "turns": 33.0,
+      "body_turns": 257.0,
+      "source_rows": 740,
+      "source_cells": 213176,
+      "max_span": 333,
+      "machine": {
+        "针床英寸": 52,
+        "针号": 7,
+        "系统数": 3
+      }
+    },
+    {
+      "part": "sleeve",
+      "name": "袖片_数字试制.pds",
+      "path": "C:\\Users\\0616\\Documents\\慈星制版试制\\本地制版工作台\\出样\\iwxi7rl6\\PDS\\袖片_数字试制.pds",
+      "bytes": 383488,
+      "sha256": "01688e94db86d6430d289027b08ea64623d8abfa01d1dec300c39e31e2a2810d",
+      "cxc_sha256": "7f87193b1233a1ee7d2de0959f2806bb0f03dfdd9fcd3d625fbd5732594dca71",
+      "knit_sha256": "bae5d449cd682a59ce76c2d953230646d65ec9513cdd9ef6a816f93efeb963eb",
+      "function_sha256": "ca0c1b38edd25ff3f5056f115f35222394d5fe5c39e2fb368ce64039438f6749",
+      "closed_verified": true,
+      "needles": 176,
+      "turns": 33.0,
+      "body_turns": 222.0,
+      "source_rows": 652,
+      "source_cells": 113150,
+      "max_span": 235,
+      "machine": {
+        "针床英寸": 52,
+        "针号": 7,
+        "系统数": 3
+      }
+    }
+  ],
+  "scope": "数字试制源花样；无起底板。现场针距、上梳及实际下机效果待核。"
+}

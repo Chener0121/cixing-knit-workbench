@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工作区资料与制版流程</title>
+<style>
+:root{font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:#232e2d;background:#fbfaf6;line-height:1.7}
+*{box-sizing:border-box}body{margin:0}main{max-width:960px;margin:auto;padding:54px 42px 64px}
+h1,h2{font-weight:650;line-height:1.3;letter-spacing:.015em}h1{font-size:clamp(29px,5vw,44px);margin:0 0 14px}h2{font-size:23px;margin:0 0 16px}h3{font-size:17px;margin:20px 0 6px}
+p{margin:8px 0}section{border-top:1px solid #c4cdc7;padding-top:22px;margin-top:28px}a{color:#155a50;text-underline-offset:3px;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #155a50;outline-offset:3px}
+nav{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:20px}table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #dde4dd;vertical-align:top}th{background:#e8efe8}td:first-child{font-weight:600;color:#233f38}
+.scroller{overflow-x:auto}.sources{font-size:14px;color:#425451}ul,ol{padding-left:1.6em}li{margin:7px 0}.note{border-left:3px solid #809d79;padding:2px 0 2px 14px;margin:14px 0}.nums{white-space:nowrap}
+@media(max-width:600px){main{padding:28px 16px 40px}th,td{padding:8px}table{min-width:490px}}
+@media print{@page{size:A4;margin:14mm}html,body{background:white}main{max-width:none;padding:0;font-size:10pt}nav[aria-label="内容"]{display:none}h1{font-size:21pt}h2{font-size:14pt}h3{font-size:11pt}section{margin-top:12pt;padding-top:8pt}table{font-size:9pt}tr,li{break-inside:avoid}h2,h3{break-after:avoid}a{color:inherit}.sources{font-size:9pt}}
+</style>
+</head>
+<body><main>
+<header><h1>工作区资料与制版流程</h1>
+<h2>TCXWW3033 M 码熊图试片</h2>
+<nav aria-label="熊图试织文件"><a href="熊图/TCXWW3033_M_熊图过渡试织.pds"><strong>熊图 PDS</strong></a><a href="熊图/TCXWW3033_M_熊图过渡试织.HCD"><strong>熊图 HCD</strong></a><a href="熊图/TCXWW3033_熊图读格预览.png"><strong>熊图读格预览</strong></a></nav>
+<p>试片以 180 针、17 转的 1×1 罗纹接四色熊图。调整罗纹到单面的过渡行，并补入 5 号纱嘴回程后，在本机恒强 16 把纱嘴版重新编译。H3 三系统、7 针、52 英寸，机头 588 行、花样 912 行、编译宽 182 针。行数、行程、撞针、对齐检测均开启，本次 16 行报告未再显示此前的危险针法及 5 号纱嘴未回原点提示。</p>
+<p class="note">图案带宽 180 针，高 107 格按设计稿比例估算。试样采用 5 号嘴鲜绿、4 号嘴漂白、3 号嘴花藏兰、6 号嘴浅兰，局部提花选 13 号背台（1×1×2 天竺）。原单未确定这一配纱和背台方案，尚未实机试织；须核实机台装纱、熊图比例、背面手感和实纱密度。<a href="熊图/TCXWW3033_前片熊图_180x107.bmp">索引色 BMP</a> · <a href="熊图/使用说明.md">取图说明</a></p>
+<nav aria-label="内容"><a href="#styles">三款样版</a><a href="#materials">培训与散图</a><a href="#workflow">纸单到上机文件</a><a href="#examples">本机试制结果</a><a href="#references">手册与开源项目</a></nav></header>
+<section id="styles"><h2>三款样版</h2>
+<p>三个 ZIP 均附设计稿 PDF、实物照片和 S／M／L 工艺单照片。共 <strong>67 个 .pds 条目</strong>，含衣片、附件和不同版本；HCD 也是 67 个。根目录另有独立的 <a href="file:///E:/cixingzb/322前.pds">322前.pds</a>，尚无资料可把它与某个款号对应。</p>
+<div class="scroller"><table><thead><tr><th scope="col">款号包</th><th scope="col">款式与设计稿针型</th><th scope="col">版件与配套</th></tr></thead><tbody>
+<tr><td><a href="file:///E:/cixingzb/25AWCDG1713.zip">25AWCDG1713</a></td><td>牛角扣拉链开衫。大身 5G／1P，领与袖口 5G／4P。</td><td>45 PDS、45 HCD，另有穿纱表。查左右前片、口袋、领、袖等分件时留意“改”版。</td></tr>
+<tr><td><a href="file:///E:/cixingzb/25AWSKT0713.zip">25AWSKT0713</a></td><td>豹纹提花半裙，仿蕾丝下摆。设计稿 12G／2P。</td><td>10 PDS、10 HCD，另有 CNT、PAT、PRM 及一个 PDD。M 纸单前幅 409 针、两幅，另含腰部工艺。</td></tr>
+<tr><td><a href="file:///E:/cixingzb/25AWTP0213.zip">25AWTP0213</a></td><td>局部字母提花套衫。设计稿 12G／1P。</td><td>12 PDS、12 HCD，S／M／L 各有前、后、袖、领四片。M 纸单前 388、后 380、袖 202、领 379 针。</td></tr>
+</tbody></table></div>
+<p><strong>取样留意版本与空文件。</strong>CDG1713 的“前左S改.HCD”为 0 字节。SKT0713 的“裤腰S.PAT”和“裤腰.SAV”为空，且“S码.jpg”表头标 M，选版时应按表内规格复核。</p>
+<p class="note"><strong>TP0213 要核对 12G 与 14 针。</strong>M 纸单写 12G、进线 1 根、密度 6.47 × 4.75。原厂 M 领 PDS 在本机打开显示 H3(14)，L 领试制沿用该模板编译时显示三系统、14 针、52 英寸。须对照实际机台定针型；若按 12G 生产，先核实 12G 配置、实测密度和样片尺寸。</p>
+</section>
+<section id="materials"><h2>培训、尺寸表与散图</h2>
+<ul>
+<li><strong>工艺培训资料</strong>含 6 份 Word 课程及 50 张图，覆盖取密度、尺寸与曲线、建模板、修改放码和特殊工具。第六课有恒强底图导出与导入；小片及工艺单范本可作练习。<a href="file:///E:/cixingzb/工艺培训资料.zip">打开培训包</a></li>
+<li><strong>童装尺寸表</strong>共 65 张工作表，按款号查尺码和部位。例：BBCARSTFORET4 表有 3M 至 24M 的胸围、身长等。使用时保留表头的测量口径和原单位，按对应款式取密。<a href="file:///E:/cixingzb/童装尺寸表.xls">打开尺寸表</a></li>
+<li><strong>1668.rar</strong>为“智能吓数1668版”安装资料，含 1 份安装说明及 7 个 EXE。档案目录未列 PDS 或 HCD。<a href="file:///E:/cixingzb/1668.rar">查看压缩包</a></li>
+</ul>
+<h3>8 张独立图片的归属</h3>
+<p><strong>绿色熊图 TCXWW3033 M 有两张互证资料。</strong>设计稿列 709 鲜绿、617 漂白、672 花藏兰、764 浅兰；初办规格表写 7 针、前后起 180 支、袖起 84 支。前片为四色提花。<a href="file:///E:/cixingzb/2399e6e45272b6e7ec584e28dde87f88.jpg">熊图设计稿</a> · <a href="file:///E:/cixingzb/696b43a1d763d7d08370cb8160af49f7.jpg">同款规格表</a></p>
+<p>其余五张设计稿分别为 <a href="file:///E:/cixingzb/1afcc681255222085ab6eaca3660a863.png">TCXWW3043 草莓嵌花 L</a>、<a href="file:///E:/cixingzb/1e09852fd93156fcb1c27f85db010fbd.png">TCXWW3019 海景提花 M（14G）</a>、<a href="file:///E:/cixingzb/c1db0c3b1bb03e677b0f285df1f47d1d.png">TCXWW3044 麻花菱格 XL（5G）</a>、<a href="file:///E:/cixingzb/e7c5b2b15ea6b2dc2d47456cbd96506b.png">TCXWW3041 兔子嵌花 S</a>、<a href="file:///E:/cixingzb/f4608295f66dd97052a4d12490921b2f.png">TCXWW3042 菱格开衫 M（7G）</a>。</p>
+<p>另有一张生产编号空白的 M 码 12 针工艺单，前 309 针、后 299 针、袖 163 针，下摆 33 转。按独立资料使用，所属款号待确认。<a href="file:///E:/cixingzb/a258ed7290a38f8959e4950139363eee.png">独立工艺单</a></p>
+</section>
+<section id="workflow"><h2>纸工艺单 → PDS 花型 → HCD 上机文件</h2>
+<ol>
+<li><strong>抄单。</strong>逐片记下款号、尺码、针型、进线根数、实测密度、起始针数、各段转数和加减针、领袖罗纹、色纱及纱嘴。按同款、同码、同部位找到样版并另存。</li>
+<li><strong>录入衣片。</strong>按 <b>F4</b>，或在作图区右键选「模板 → 标准」。在工艺单选实际机型、系统数及起底板，填起始针数、罗纹类型与转数。在大身／领子表逐段填「转、针、次、编织」；两表的加减针默认正负号相反。点「检查」核对总高度、顶部针数等，再点「确定」生成。工艺单可单独保存为 CXC。</li>
+<li><strong>套用已有花样。</strong>等宽直身可用「插入列」复制针列，罗纹按完整循环增减。需要延长循环段时，在 L201「节约」中调整次数，CNT 起点应为奇数行，终点为偶数行。若从 BMP 图案开始，先新建画板，再选「文件 → 导入」。按工艺补齐组织、纱嘴、功能线与结束行。</li>
+<li><strong>保存与编译。</strong>「文件 → 另存为」保存可编辑的 PDS。选「横机 → 自动生成动作文件」，根据实际机型确认编译参数，记录警告及其对应花版行。成功时软件显示 CNT、PAT 行数并加载动作。</li>
+<li><strong>复核与打样。</strong>「视图 → 工具栏 → 工作区 → 读取动作」重新打开本次 HCD，「模拟」逐段核对前后床出针、纱嘴和机头方向。对照纸单检查宽度、循环及结束行，再到对应机台打样核尺寸；需记录实测小片或样衣尺寸。</li>
+</ol>
+<p class="sources">本机手册第 60–65、213–214、231–232、273–275、294–299、308、372、416–418、451、546–552 页。<a href="file:///E:/HENGQIANG/HQPDS16/hqpds16_cn.pdf">打开本机恒强说明书</a></p>
+</section>
+<section id="examples"><h2>本机试制结果</h2>
+<p><strong>TP0213 L 领片。</strong>纸单开 395 针，四段净针数 97、42、97、156，另计三枚记号针。恒强已写出 HCD，编译统计为机头总行数 74、花样总行数 83、花样宽度 396。机台试织和成品尺寸待验证。<a href="领片/TP0213_L领_395针.pds">L 领 PDS</a> · <a href="领片/TP0213_L领_395针.HCD">L 领 HCD</a></p>
+<p><strong>TCXWW3033 M 下摆。</strong>在恒强 F4 原生录入 180 针、17 转、1×1 罗纹，生成 49 源行。在最后有效针格同行的 L222「结束」设 1 后，软件成功编译；H3(7) 配置下机头 48 行、花样 50 行。<a href="下摆/TCXWW3033_M_180针17转.CXC">下摆工艺单</a> · <a href="下摆/TCXWW3033_M_180针17转.pds">下摆 PDS</a> · <a href="下摆/TCXWW3033_M_180针17转.HCD">下摆 HCD</a></p>
+<p><strong>同款 M 码袖口。</strong>沿用下摆的三系统矩形罗纹模板，按规格表改起始针数。恒强 F4 回读显示 84 针、17 转、1×1 罗纹。<a href="下摆/TCXWW3033_M_袖口_84针17转.CXC">袖口工艺单</a> · <a href="下摆/make_rib_cxc.py">工艺单生成脚本</a> · <a href="下摆/CXC使用说明.md">使用说明</a></p>
+</section>
+<section id="references"><h2>官方资料与开源项目</h2>
+<p>恒强提供对应版本的制版说明书，并说明不同电控可使用 HCD 或兼容的 CNT／PAT 上机文件。交机器前按该机型的控制系统确认格式。<a href="https://www.hqcnc.cn/companyfile/5.html">恒强官方制版说明书</a> · <a href="https://www.hqcnc.cn/product/354.html">恒强横机制版产品说明</a></p>
+<p>CMU 的参数化毛衣项目可参考尺寸与衣片生成；它输出 Knitout（.k），公开的 Kniterate 后端输出 .kc。本次检索未找到可验证的恒强 CXC／PDS 开源写入器。<a href="https://github.com/textiles-lab/parametric-sweater">参数化毛衣项目</a> · <a href="https://github.com/textiles-lab/knitout-backend-kniterate">Kniterate 后端</a></p>
+</section>
+</main></body></html>

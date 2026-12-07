@@ -1,0 +1,2594 @@
+{
+  "确认时间": "2026-12-02T13:38:41+08:00",
+  "原图": "软件验证_全新100码工艺单.bmp",
+  "原图指纹": "6a8e3fb276e96cc3a9d2076c123327eba059f0bee61bbf6b50b1bc6cae4fec22",
+  "草稿版本": 1,
+  "机型": "h3_12g52_trial",
+  "已确认数字试制范围": true,
+  "字段": {
+    "gauge_text": "12",
+    "style": "",
+    "size": "100",
+    "body_density_text": "5.46支X6.12转",
+    "rib_density_text": "7.43转",
+    "collar_gauge": "12",
+    "collar_cast_on": "381",
+    "collar_rib_structure": "",
+    "collar_rib_turns": "",
+    "collar_spacing": "46v56v46v56v46v126",
+    "back_neck_annotation": "",
+    "back_cast_on": "273",
+    "back_rib_structure": "1×1珠地",
+    "back_rib_turns": "38",
+    "back_rib_slant": "",
+    "back_body_turns": "330",
+    "back_body_structure": "1×1珠地",
+    "back_start_instruction": "面1支包圆筒1.5转",
+    "back_bind_off": "8",
+    "back_stages": "193/273;119/189;18/97",
+    "back_arm_rows": "2,2,4,6;3,2,3,6;4,2,10,6",
+    "back_shoulder_rows": "1,2,3,0;1,2,10,0;1,4,5,0",
+    "back_neck_rows": "",
+    "back_arm_first": "1",
+    "back_shoulder_first": "63",
+    "back_shoulder_finish": "1",
+    "back_neck_first": "",
+    "back_neck_finish": "",
+    "back_center": "",
+    "back_shoulder_left": "46",
+    "back_shoulder_right": "46",
+    "back_middle_turns": "",
+    "back_neck_turns": "",
+    "back_split_cue": "",
+    "back_neck_shoulder_index": "",
+    "back_neck_split_at": "",
+    "back_twist": "",
+    "front_cast_on": "281",
+    "front_rib_structure": "1×1珠地",
+    "front_rib_turns": "38",
+    "front_rib_slant": "",
+    "front_body_turns": "312",
+    "front_body_structure": "1×1珠地",
+    "front_start_instruction": "面1支包圆筒1.5转",
+    "front_bind_off": "8",
+    "front_stages": "193/281;101/189;18/97;36/97",
+    "front_arm_rows": "2,2,8,6;3,2,3,6;4,2,8,6",
+    "front_shoulder_rows": "1,2,3,0;1,2,10,0;1,4,5,0",
+    "front_neck_rows": "2,2,9,0;3,2,6,0",
+    "front_arm_first": "1",
+    "front_shoulder_first": "18",
+    "front_shoulder_finish": "1",
+    "front_neck_first": "1",
+    "front_neck_finish": "1",
+    "front_center": "37",
+    "front_shoulder_left": "46",
+    "front_shoulder_right": "46",
+    "front_middle_turns": "",
+    "front_neck_turns": "36",
+    "front_split_cue": "",
+    "front_neck_middle_offset": "27",
+    "front_neck_split_stitch": "",
+    "front_neck_split_at": "276",
+    "front_twist": "",
+    "sleeve_cast_on": "139",
+    "sleeve_rib_structure": "1×1珠地",
+    "sleeve_rib_turns": "38",
+    "sleeve_rib_slant": "",
+    "sleeve_body_turns": "367",
+    "sleeve_body_structure": "1×1珠地",
+    "sleeve_start_instruction": "面1支包圆筒1.5",
+    "sleeve_bind_off": "8",
+    "sleeve_stages": "209/197;19/197;85/37;54/37",
+    "sleeve_increase_rows": "7,1,23,0;8,1,6,0",
+    "sleeve_cap_rows": "3,2,14,6;2,2,22,6",
+    "sleeve_increase_first": "7",
+    "sleeve_before_cap": "19",
+    "sleeve_cap_first": "1",
+    "sleeve_cap_finish": "55",
+    "sleeve_top_mark": "",
+    "material_text": "1 条 26支100%羊绒",
+    "back_cast_tube_turns": "1.5",
+    "back_actions_original": "2-1坑-4；3-1坑-3；4- 1坑 - 10；1 - 1坑 - 3 (单扒收)；1 - 1坑 - 10；1-2坑- 5",
+    "back_rib_original": "衫脚：1x1珠地1条毛38转",
+    "front_cast_tube_turns": "1.5",
+    "front_actions_original": "2-1坑-8；3-1坑-3(3坑边)；4-1坑 - 8-；1- 1坑 - 3 (单扒收)；1 - 1坑 - 10；1-2坑 -5；2-1坑-9-；3-1坑-6",
+    "front_rib_original": "衫脚：1x1珠地1条毛38转",
+    "sleeve_cast_tube_turns": "1.5",
+    "sleeve_actions_original": "7 + 1 + 23；8 + 1 + 6；3 - 1坑 - 14-；2-1坑-22-",
+    "sleeve_rib_original": "袖咀：1x1珠地1条毛38转",
+    "extra_cast_0": "381",
+    "needle_per_pit": "2",
+    "back_bind_pits": "4",
+    "back_edge_pits": "3",
+    "front_bind_pits": "4",
+    "front_edge_pits": "3",
+    "sleeve_bind_pits": "4",
+    "sleeve_edge_pits": "3",
+    "back_cast_wrap": "面1支包",
+    "front_cast_wrap": "面1支包",
+    "sleeve_cast_wrap": "面1支包"
+  },
+  "原文及位置": [
+    {
+      "key": "gauge_text",
+      "label": "前后幅袖针号原文",
+      "value": "12",
+      "evidence": [
+        {
+          "text": "前后幅袖(针号：12针)",
+          "box": [
+            331,
+            140,
+            696,
+            186
+          ],
+          "confidence": 0.9462,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "style",
+      "label": "款式编号",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "size",
+      "label": "尺码",
+      "value": "100",
+      "evidence": [
+        {
+          "text": "尺码 100",
+          "box": [
+            0,
+            33,
+            217,
+            99
+          ],
+          "confidence": 0.93192,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "body_density_text",
+      "label": "单边平方原文",
+      "value": "5.46支X6.12转",
+      "evidence": [
+        {
+          "text": "平方：5.46支X 6.12转",
+          "box": [
+            390,
+            335,
+            769,
+            381
+          ],
+          "confidence": 0.95557,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "rib_density_text",
+      "label": "罗纹平方原文",
+      "value": "7.43转",
+      "evidence": [
+        {
+          "text": "平方：7.43 转",
+          "box": [
+            388,
+            573,
+            607,
+            626
+          ],
+          "confidence": 0.91465,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "collar_gauge",
+      "label": "领贴针号",
+      "value": "12",
+      "evidence": [
+        {
+          "text": "领贴 12 针",
+          "box": [
+            951,
+            101,
+            1179,
+            156
+          ],
+          "confidence": 0.86378,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "collar_cast_on",
+      "label": "领贴起针",
+      "value": "381",
+      "evidence": [
+        {
+          "text": "(1条)领贴：开381支面1支包",
+          "box": [
+            923,
+            729,
+            1511,
+            781
+          ],
+          "confidence": 0.98608,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "collar_rib_structure",
+      "label": "领贴罗纹组织",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "collar_rib_turns",
+      "label": "领贴罗纹转数",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "collar_spacing",
+      "label": "领贴间纱的V标记",
+      "value": "46v56v46v56v46v126",
+      "evidence": [
+        {
+          "text": "46 v 56 v 46 v 56 v 46 v 126，间纱完",
+          "box": [
+            948,
+            282,
+            1584,
+            328
+          ],
+          "confidence": 0.90513,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_neck_annotation",
+      "label": "后领间纱旁的独立标注",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": "照录纸面；与肩领中央针数的关系待核。"
+    },
+    {
+      "key": "back_cast_on",
+      "label": "后片起针",
+      "value": "273",
+      "evidence": [
+        {
+          "text": "后幅：开273支面1支包圆筒1.5转",
+          "box": [
+            882,
+            2001,
+            1556,
+            2047
+          ],
+          "confidence": 0.99709,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_rib_structure",
+      "label": "后片罗纹组织",
+      "value": "1×1珠地",
+      "evidence": [
+        {
+          "text": "衫脚：1x1珠地1条毛38转",
+          "box": [
+            878,
+            1943,
+            1463,
+            1994
+          ],
+          "confidence": 0.99349,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_rib_turns",
+      "label": "后片罗纹转数",
+      "value": "38",
+      "evidence": [
+        {
+          "text": "衫脚：1x1珠地1条毛38转",
+          "box": [
+            878,
+            1943,
+            1463,
+            1994
+          ],
+          "confidence": 0.99349,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_rib_slant",
+      "label": "后片斜针原文",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "back_body_turns",
+      "label": "后片身总转数",
+      "value": "330",
+      "evidence": [
+        {
+          "text": "衫身共330转",
+          "box": [
+            1044,
+            948,
+            1316,
+            1000
+          ],
+          "confidence": 0.99996,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_body_structure",
+      "label": "后片大身组织",
+      "value": "1×1珠地",
+      "evidence": [
+        {
+          "text": "衫身：1x1 珠地",
+          "box": [
+            948,
+            1853,
+            1254,
+            1905
+          ],
+          "confidence": 0.93951,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_start_instruction",
+      "label": "后片上梳和过渡",
+      "value": "面1支包圆筒1.5转",
+      "evidence": [
+        {
+          "text": "后幅：开273支面1支包圆筒1.5转",
+          "box": [
+            882,
+            2001,
+            1556,
+            2047
+          ],
+          "confidence": 0.99709,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_bind_off",
+      "label": "后片两侧各套针数",
+      "value": "8",
+      "evidence": [
+        {
+          "text": "两边各套针4坑",
+          "box": [
+            945,
+            1746,
+            1259,
+            1799
+          ],
+          "confidence": 0.99934,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "纸上按坑计，换算需复核。"
+    },
+    {
+      "key": "back_stages",
+      "label": "后片阶段（转/针）",
+      "value": "193/273;119/189;18/97",
+      "evidence": [
+        {
+          "text": "193",
+          "box": [
+            717,
+            1264,
+            799,
+            1316
+          ],
+          "confidence": 0.99999,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "273",
+          "box": [
+            813,
+            1264,
+            898,
+            1316
+          ],
+          "confidence": 1.0,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "119",
+          "box": [
+            717,
+            1211,
+            799,
+            1265
+          ],
+          "confidence": 0.99999,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "189",
+          "box": [
+            816,
+            1211,
+            897,
+            1265
+          ],
+          "confidence": 0.99999,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "18",
+          "box": [
+            740,
+            1158,
+            802,
+            1210
+          ],
+          "confidence": 0.99999,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "97",
+          "box": [
+            816,
+            1158,
+            880,
+            1210
+          ],
+          "confidence": 1.0,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "阶段栏从下向上，肩领可能重叠。"
+    },
+    {
+      "key": "back_arm_rows",
+      "label": "后片夹位收针",
+      "value": "2,2,4,6;3,2,3,6;4,2,10,6",
+      "evidence": [
+        {
+          "text": "2-1坑-4",
+          "box": [
+            944,
+            1641,
+            1149,
+            1695
+          ],
+          "confidence": 0.99967,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3-1坑-3",
+          "box": [
+            945,
+            1590,
+            1148,
+            1639
+          ],
+          "confidence": 0.99988,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "4- 1坑 - 10",
+          "box": [
+            944,
+            1536,
+            1179,
+            1588
+          ],
+          "confidence": 0.87978,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "(3坑边)",
+          "box": [
+            1184,
+            1588,
+            1359,
+            1644
+          ],
+          "confidence": 0.99597,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由下至上，间隔,每次每侧针数,次数,边宽。按坑计的段已另列原文；单扒收与停针有别。"
+    },
+    {
+      "key": "back_shoulder_rows",
+      "label": "后片肩部停针",
+      "value": "1,2,3,0;1,2,10,0;1,4,5,0",
+      "evidence": [
+        {
+          "text": "1 - 1坑 - 3 (单扒收)",
+          "box": [
+            951,
+            1431,
+            1323,
+            1481
+          ],
+          "confidence": 0.90261,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1 - 1坑 - 10",
+          "box": [
+            947,
+            1374,
+            1172,
+            1429
+          ],
+          "confidence": 0.9142,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1-2坑- 5",
+          "box": [
+            945,
+            1323,
+            1149,
+            1381
+          ],
+          "confidence": 0.94969,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由下至上，间隔,每次每侧针数,次数,边宽。按坑计的段已另列原文；单扒收与停针有别。"
+    },
+    {
+      "key": "back_neck_rows",
+      "label": "后片收领",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": "由下向上。每段填“间隔,每侧针数,次数,边宽”，针数均为正；多段用英文分号分开。"
+    },
+    {
+      "key": "back_arm_first",
+      "label": "后片首次夹位收针前转数",
+      "value": "1",
+      "evidence": [
+        {
+          "text": "1转",
+          "box": [
+            944,
+            1690,
+            1039,
+            1748
+          ],
+          "confidence": 0.99976,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_shoulder_first",
+      "label": "后片停肩前直织转数",
+      "value": "63",
+      "evidence": [
+        {
+          "text": "63 转",
+          "box": [
+            944,
+            1481,
+            1059,
+            1538
+          ],
+          "confidence": 0.94186,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_shoulder_finish",
+      "label": "后片停肩后齐织转数",
+      "value": "1",
+      "evidence": [
+        {
+          "text": "1转",
+          "box": [
+            944,
+            1268,
+            1038,
+            1328
+          ],
+          "confidence": 0.99972,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_neck_first",
+      "label": "后片领口首次转数",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "back_neck_finish",
+      "label": "后片领口末段齐织转数",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "back_center",
+      "label": "后片中央开领针数",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "back_shoulder_left",
+      "label": "后片左肩总针数",
+      "value": "46",
+      "evidence": [
+        {
+          "text": "23坑（97支）23坑",
+          "box": [
+            1017,
+            1001,
+            1355,
+            1055
+          ],
+          "confidence": 0.92713,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由纸面肩坑数及本单宽度验算换算。"
+    },
+    {
+      "key": "back_shoulder_right",
+      "label": "后片右肩总针数",
+      "value": "46",
+      "evidence": [
+        {
+          "text": "23坑（97支）23坑",
+          "box": [
+            1017,
+            1001,
+            1355,
+            1055
+          ],
+          "confidence": 0.92713,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由纸面肩坑数及本单宽度验算换算。"
+    },
+    {
+      "key": "back_middle_turns",
+      "label": "后片夹位上方阶段转数",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": "阶段栏由下向上第3段；夹边扭叉针格需单独确认。"
+    },
+    {
+      "key": "back_neck_turns",
+      "label": "后片领深总转数",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": "阶段栏最上一行，领与肩横向分配在大身顶部重叠。"
+    },
+    {
+      "key": "back_split_cue",
+      "label": "后片纸单开领提示",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "back_neck_shoulder_index",
+      "label": "后片开领在第几次停肩",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "back_neck_split_at",
+      "label": "后片开领时的大身累计转数",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": "由大身总转数减纸面领深得到；与原图开领提示对照。"
+    },
+    {
+      "key": "back_twist",
+      "label": "后片夹边扭叉原文",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "front_cast_on",
+      "label": "前片起针",
+      "value": "281",
+      "evidence": [
+        {
+          "text": "前幅：开281支面1支包圆筒1.5转",
+          "box": [
+            1833,
+            1989,
+            2511,
+            2040
+          ],
+          "confidence": 0.99528,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_rib_structure",
+      "label": "前片罗纹组织",
+      "value": "1×1珠地",
+      "evidence": [
+        {
+          "text": "衫脚：1x1珠地1条毛38转",
+          "box": [
+            1831,
+            1934,
+            2416,
+            1987
+          ],
+          "confidence": 0.99376,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_rib_turns",
+      "label": "前片罗纹转数",
+      "value": "38",
+      "evidence": [
+        {
+          "text": "衫脚：1x1珠地1条毛38转",
+          "box": [
+            1831,
+            1934,
+            2416,
+            1987
+          ],
+          "confidence": 0.99376,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_rib_slant",
+      "label": "前片斜针原文",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "front_body_turns",
+      "label": "前片身总转数",
+      "value": "312",
+      "evidence": [
+        {
+          "text": "衫身共312转",
+          "box": [
+            2082,
+            720,
+            2353,
+            772
+          ],
+          "confidence": 0.99996,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_body_structure",
+      "label": "前片大身组织",
+      "value": "1×1珠地",
+      "evidence": [
+        {
+          "text": "衫身：1x1 珠地",
+          "box": [
+            1902,
+            1865,
+            2207,
+            1913
+          ],
+          "confidence": 0.94434,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_start_instruction",
+      "label": "前片上梳和过渡",
+      "value": "面1支包圆筒1.5转",
+      "evidence": [
+        {
+          "text": "前幅：开281支面1支包圆筒1.5转",
+          "box": [
+            1833,
+            1989,
+            2511,
+            2040
+          ],
+          "confidence": 0.99528,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_bind_off",
+      "label": "前片两侧各套针数",
+      "value": "8",
+      "evidence": [
+        {
+          "text": "两边各套针4坑",
+          "box": [
+            1900,
+            1755,
+            2214,
+            1808
+          ],
+          "confidence": 0.99925,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "纸上按坑计，换算需复核。"
+    },
+    {
+      "key": "front_stages",
+      "label": "前片阶段（转/针）",
+      "value": "193/281;101/189;18/97;36/97",
+      "evidence": [
+        {
+          "text": "193 281",
+          "box": [
+            1680,
+            1318,
+            1856,
+            1373
+          ],
+          "confidence": 0.99599,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "101 189",
+          "box": [
+            1681,
+            1267,
+            1862,
+            1322
+          ],
+          "confidence": 0.97612,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "18 97",
+          "box": [
+            1702,
+            1212,
+            1846,
+            1268
+          ],
+          "confidence": 0.98496,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "36 97",
+          "box": [
+            1702,
+            1158,
+            1843,
+            1213
+          ],
+          "confidence": 0.9877,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "阶段栏从下向上，肩领可能重叠。"
+    },
+    {
+      "key": "front_arm_rows",
+      "label": "前片夹位收针",
+      "value": "2,2,8,6;3,2,3,6;4,2,8,6",
+      "evidence": [
+        {
+          "text": "2-1坑-8",
+          "box": [
+            1899,
+            1650,
+            2116,
+            1703
+          ],
+          "confidence": 0.99976,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3-1坑-3(3坑边)",
+          "box": [
+            1897,
+            1596,
+            2295,
+            1654
+          ],
+          "confidence": 0.98717,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "4-1坑 - 8-",
+          "box": [
+            1900,
+            1548,
+            2111,
+            1595
+          ],
+          "confidence": 0.86717,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由下至上，间隔,每次每侧针数,次数,边宽。按坑计的段已另列原文；单扒收与停针有别。"
+    },
+    {
+      "key": "front_shoulder_rows",
+      "label": "前片肩部停针",
+      "value": "1,2,3,0;1,2,10,0;1,4,5,0",
+      "evidence": [
+        {
+          "text": "1- 1坑 - 3 (单扒收)",
+          "box": [
+            1902,
+            1386,
+            2278,
+            1440
+          ],
+          "confidence": 0.90391,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1 - 1坑 - 10",
+          "box": [
+            1900,
+            1333,
+            2123,
+            1386
+          ],
+          "confidence": 0.89536,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1-2坑 -5",
+          "box": [
+            1900,
+            1280,
+            2102,
+            1334
+          ],
+          "confidence": 0.92925,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由下至上，间隔,每次每侧针数,次数,边宽。按坑计的段已另列原文；单扒收与停针有别。"
+    },
+    {
+      "key": "front_neck_rows",
+      "label": "前片收领",
+      "value": "2,2,9,0;3,2,6,0",
+      "evidence": [
+        {
+          "text": "2-1坑-9-",
+          "box": [
+            2139,
+            1126,
+            2350,
+            1186
+          ],
+          "confidence": 0.94763,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3-1坑-6",
+          "box": [
+            2142,
+            1079,
+            2349,
+            1129
+          ],
+          "confidence": 0.99974,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由下至上，间隔,每次每侧针数,次数,边宽。按坑计的段已另列原文；单扒收与停针有别。"
+    },
+    {
+      "key": "front_arm_first",
+      "label": "前片首次夹位收针前转数",
+      "value": "1",
+      "evidence": [
+        {
+          "text": "1转",
+          "box": [
+            1897,
+            1699,
+            1993,
+            1757
+          ],
+          "confidence": 0.99964,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_shoulder_first",
+      "label": "前片停肩前直织转数",
+      "value": "18",
+      "evidence": [
+        {
+          "text": "18 转",
+          "box": [
+            1900,
+            1436,
+            2012,
+            1493
+          ],
+          "confidence": 0.901,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_shoulder_finish",
+      "label": "前片停肩后齐织转数",
+      "value": "1",
+      "evidence": [
+        {
+          "text": "1转",
+          "box": [
+            1897,
+            1223,
+            1993,
+            1283
+          ],
+          "confidence": 0.99966,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_neck_first",
+      "label": "前片领口首次转数",
+      "value": "1",
+      "evidence": [
+        {
+          "text": "领：1转",
+          "box": [
+            2085,
+            1181,
+            2233,
+            1238
+          ],
+          "confidence": 0.9131,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_neck_finish",
+      "label": "前片领口末段齐织转数",
+      "value": "1",
+      "evidence": [
+        {
+          "text": "齐织 1 转及",
+          "box": [
+            2083,
+            1024,
+            2329,
+            1077
+          ],
+          "confidence": 0.92249,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_center",
+      "label": "前片中央开领针数",
+      "value": "37",
+      "evidence": [
+        {
+          "text": "27转中停37支分边收领",
+          "box": [
+            1902,
+            1493,
+            2385,
+            1541
+          ],
+          "confidence": 0.99985,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_shoulder_left",
+      "label": "前片左肩总针数",
+      "value": "46",
+      "evidence": [
+        {
+          "text": "23坑（97支）23坑",
+          "box": [
+            2053,
+            773,
+            2391,
+            827
+          ],
+          "confidence": 0.92363,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由纸面肩坑数及本单宽度验算换算。"
+    },
+    {
+      "key": "front_shoulder_right",
+      "label": "前片右肩总针数",
+      "value": "46",
+      "evidence": [
+        {
+          "text": "23坑（97支）23坑",
+          "box": [
+            2053,
+            773,
+            2391,
+            827
+          ],
+          "confidence": 0.92363,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由纸面肩坑数及本单宽度验算换算。"
+    },
+    {
+      "key": "front_middle_turns",
+      "label": "前片夹位上方阶段转数",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": "阶段栏由下向上第3段；夹边扭叉针格需单独确认。"
+    },
+    {
+      "key": "front_neck_turns",
+      "label": "前片领深总转数",
+      "value": "36",
+      "evidence": [
+        {
+          "text": "36 97",
+          "box": [
+            1702,
+            1158,
+            1843,
+            1213
+          ],
+          "confidence": 0.9877,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_split_cue",
+      "label": "前片纸单开领提示",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "front_neck_middle_offset",
+      "label": "前片夹位后至中落的转数",
+      "value": "27",
+      "evidence": [
+        {
+          "text": "27转中停37支分边收领",
+          "box": [
+            1902,
+            1493,
+            2385,
+            1541
+          ],
+          "confidence": 0.99985,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_neck_split_stitch",
+      "label": "前片首段收领做法",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "front_neck_split_at",
+      "label": "前片开领时的大身累计转数",
+      "value": "276",
+      "evidence": [
+        {
+          "text": "衫身共312转",
+          "box": [
+            2082,
+            720,
+            2353,
+            772
+          ],
+          "confidence": 0.99996,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "36 97",
+          "box": [
+            1702,
+            1158,
+            1843,
+            1213
+          ],
+          "confidence": 0.9877,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "大身总转减纸面领深。"
+    },
+    {
+      "key": "front_twist",
+      "label": "前片夹边扭叉原文",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "sleeve_cast_on",
+      "label": "袖片起针",
+      "value": "139",
+      "evidence": [
+        {
+          "text": "袖：开139支面1支包圆筒1.5",
+          "box": [
+            2735,
+            1998,
+            3314,
+            2050
+          ],
+          "confidence": 0.99621,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_rib_structure",
+      "label": "袖片罗纹组织",
+      "value": "1×1珠地",
+      "evidence": [
+        {
+          "text": "袖咀：1x1珠地1条毛38转",
+          "box": [
+            2735,
+            1945,
+            3314,
+            1996
+          ],
+          "confidence": 0.97022,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_rib_turns",
+      "label": "袖片罗纹转数",
+      "value": "38",
+      "evidence": [
+        {
+          "text": "袖咀：1x1珠地1条毛38转",
+          "box": [
+            2735,
+            1945,
+            3314,
+            1996
+          ],
+          "confidence": 0.97022,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_rib_slant",
+      "label": "袖片斜针原文",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "sleeve_body_turns",
+      "label": "袖片身总转数",
+      "value": "367",
+      "evidence": [
+        {
+          "text": "袖身共367转",
+          "box": [
+            2846,
+            870,
+            3119,
+            922
+          ],
+          "confidence": 0.99908,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_body_structure",
+      "label": "袖片大身组织",
+      "value": "1×1珠地",
+      "evidence": [
+        {
+          "text": "袖身：1x1珠地",
+          "box": [
+            2753,
+            1826,
+            3060,
+            1879
+          ],
+          "confidence": 0.98096,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_start_instruction",
+      "label": "袖片上梳和过渡",
+      "value": "面1支包圆筒1.5",
+      "evidence": [
+        {
+          "text": "袖：开139支面1支包圆筒1.5",
+          "box": [
+            2735,
+            1998,
+            3314,
+            2050
+          ],
+          "confidence": 0.99621,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_bind_off",
+      "label": "袖片两侧各套针数",
+      "value": "8",
+      "evidence": [
+        {
+          "text": "两边各套针4坑",
+          "box": [
+            2753,
+            1561,
+            3066,
+            1614
+          ],
+          "confidence": 0.99973,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "纸上按坑计，换算需复核。"
+    },
+    {
+      "key": "sleeve_stages",
+      "label": "袖片阶段（转/针）",
+      "value": "209/197;19/197;85/37;54/37",
+      "evidence": [
+        {
+          "text": "209 197",
+          "box": [
+            2517,
+            1288,
+            2695,
+            1337
+          ],
+          "confidence": 0.98361,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "19 197",
+          "box": [
+            2540,
+            1234,
+            2701,
+            1289
+          ],
+          "confidence": 0.94499,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "85 37",
+          "box": [
+            2540,
+            1179,
+            2682,
+            1235
+          ],
+          "confidence": 0.99397,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "54 37",
+          "box": [
+            2541,
+            1128,
+            2680,
+            1182
+          ],
+          "confidence": 0.99276,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "阶段栏从下向上，肩领可能重叠。"
+    },
+    {
+      "key": "sleeve_increase_rows",
+      "label": "袖片袖身加针",
+      "value": "7,1,23,0;8,1,6,0",
+      "evidence": [
+        {
+          "text": "7 + 1 + 23",
+          "box": [
+            2751,
+            1721,
+            2946,
+            1769
+          ],
+          "confidence": 0.9895,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "8 + 1 + 6",
+          "box": [
+            2751,
+            1669,
+            2931,
+            1718
+          ],
+          "confidence": 0.93734,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "由下至上，间隔,每次每侧针数,次数,边宽。按坑计的段已另列原文；单扒收与停针有别。"
+    },
+    {
+      "key": "sleeve_cap_rows",
+      "label": "袖片袖山收针",
+      "value": "3,2,14,6;2,2,22,6",
+      "evidence": [
+        {
+          "text": "3 - 1坑 - 14-",
+          "box": [
+            2750,
+            1454,
+            2984,
+            1508
+          ],
+          "confidence": 0.86876,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "2-1坑-22-",
+          "box": [
+            2748,
+            1400,
+            2981,
+            1458
+          ],
+          "confidence": 0.95794,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "(3坑边)",
+          "box": [
+            2984,
+            1422,
+            3171,
+            1490
+          ],
+          "confidence": 0.99548,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "由下至上，间隔,每次每侧针数,次数,边宽。按坑计的段已另列原文；单扒收与停针有别。"
+    },
+    {
+      "key": "sleeve_increase_first",
+      "label": "袖片首次加针前转数",
+      "value": "7",
+      "evidence": [
+        {
+          "text": "7转",
+          "box": [
+            2751,
+            1771,
+            2843,
+            1827
+          ],
+          "confidence": 0.99998,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_before_cap",
+      "label": "袖片袖山前直织转数",
+      "value": "19",
+      "evidence": [
+        {
+          "text": "19转",
+          "box": [
+            2750,
+            1611,
+            2864,
+            1670
+          ],
+          "confidence": 0.99998,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_cap_first",
+      "label": "袖片首次袖山收针前转数",
+      "value": "1",
+      "evidence": [
+        {
+          "text": "1转",
+          "box": [
+            2751,
+            1507,
+            2843,
+            1562
+          ],
+          "confidence": 0.99981,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_cap_finish",
+      "label": "袖片袖顶直织转数",
+      "value": "55",
+      "evidence": [
+        {
+          "text": "55 转",
+          "box": [
+            2750,
+            1348,
+            2865,
+            1405
+          ],
+          "confidence": 0.88118,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_top_mark",
+      "label": "袖片袖顶记号",
+      "value": null,
+      "evidence": [],
+      "status": "缺失",
+      "note": ""
+    },
+    {
+      "key": "material_text",
+      "label": "原纸毛料说明",
+      "value": "1 条 26支100%羊绒",
+      "evidence": [
+        {
+          "text": "1 条 26支100%羊绒",
+          "box": [
+            337,
+            1836,
+            657,
+            1882
+          ],
+          "confidence": 0.93044,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "纸面从下向上，保留原文、单位和括注。"
+    },
+    {
+      "key": "back_cast_tube_turns",
+      "label": "后片起底圆筒／空转转数",
+      "value": "1.5",
+      "evidence": [
+        {
+          "text": "后幅：开273支面1支包圆筒1.5转",
+          "box": [
+            882,
+            2001,
+            1556,
+            2047
+          ],
+          "confidence": 0.99709,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "back_actions_original",
+      "label": "后片收放工艺原文",
+      "value": "2-1坑-4；3-1坑-3；4- 1坑 - 10；1 - 1坑 - 3 (单扒收)；1 - 1坑 - 10；1-2坑- 5",
+      "evidence": [
+        {
+          "text": "2-1坑-4",
+          "box": [
+            944,
+            1641,
+            1149,
+            1695
+          ],
+          "confidence": 0.99967,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3-1坑-3",
+          "box": [
+            945,
+            1590,
+            1148,
+            1639
+          ],
+          "confidence": 0.99988,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "4- 1坑 - 10",
+          "box": [
+            944,
+            1536,
+            1179,
+            1588
+          ],
+          "confidence": 0.87978,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1 - 1坑 - 3 (单扒收)",
+          "box": [
+            951,
+            1431,
+            1323,
+            1481
+          ],
+          "confidence": 0.90261,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1 - 1坑 - 10",
+          "box": [
+            947,
+            1374,
+            1172,
+            1429
+          ],
+          "confidence": 0.9142,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1-2坑- 5",
+          "box": [
+            945,
+            1323,
+            1149,
+            1381
+          ],
+          "confidence": 0.94969,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "纸面从下向上，保留原文、单位和括注。"
+    },
+    {
+      "key": "back_rib_original",
+      "label": "后片下摆/袖口纸面原文",
+      "value": "衫脚：1x1珠地1条毛38转",
+      "evidence": [
+        {
+          "text": "衫脚：1x1珠地1条毛38转",
+          "box": [
+            878,
+            1943,
+            1463,
+            1994
+          ],
+          "confidence": 0.99349,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "纸面从下向上，保留原文、单位和括注。"
+    },
+    {
+      "key": "front_cast_tube_turns",
+      "label": "前片起底圆筒／空转转数",
+      "value": "1.5",
+      "evidence": [
+        {
+          "text": "前幅：开281支面1支包圆筒1.5转",
+          "box": [
+            1833,
+            1989,
+            2511,
+            2040
+          ],
+          "confidence": 0.99528,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "front_actions_original",
+      "label": "前片收放工艺原文",
+      "value": "2-1坑-8；3-1坑-3(3坑边)；4-1坑 - 8-；1- 1坑 - 3 (单扒收)；1 - 1坑 - 10；1-2坑 -5；2-1坑-9-；3-1坑-6",
+      "evidence": [
+        {
+          "text": "2-1坑-8",
+          "box": [
+            1899,
+            1650,
+            2116,
+            1703
+          ],
+          "confidence": 0.99976,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3-1坑-3(3坑边)",
+          "box": [
+            1897,
+            1596,
+            2295,
+            1654
+          ],
+          "confidence": 0.98717,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "4-1坑 - 8-",
+          "box": [
+            1900,
+            1548,
+            2111,
+            1595
+          ],
+          "confidence": 0.86717,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1- 1坑 - 3 (单扒收)",
+          "box": [
+            1902,
+            1386,
+            2278,
+            1440
+          ],
+          "confidence": 0.90391,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1 - 1坑 - 10",
+          "box": [
+            1900,
+            1333,
+            2123,
+            1386
+          ],
+          "confidence": 0.89536,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "1-2坑 -5",
+          "box": [
+            1900,
+            1280,
+            2102,
+            1334
+          ],
+          "confidence": 0.92925,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "2-1坑-9-",
+          "box": [
+            2139,
+            1126,
+            2350,
+            1186
+          ],
+          "confidence": 0.94763,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3-1坑-6",
+          "box": [
+            2142,
+            1079,
+            2349,
+            1129
+          ],
+          "confidence": 0.99974,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "纸面从下向上，保留原文、单位和括注。"
+    },
+    {
+      "key": "front_rib_original",
+      "label": "前片下摆/袖口纸面原文",
+      "value": "衫脚：1x1珠地1条毛38转",
+      "evidence": [
+        {
+          "text": "衫脚：1x1珠地1条毛38转",
+          "box": [
+            1831,
+            1934,
+            2416,
+            1987
+          ],
+          "confidence": 0.99376,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "纸面从下向上，保留原文、单位和括注。"
+    },
+    {
+      "key": "sleeve_cast_tube_turns",
+      "label": "袖片起底圆筒／空转转数",
+      "value": "1.5",
+      "evidence": [
+        {
+          "text": "袖：开139支面1支包圆筒1.5",
+          "box": [
+            2735,
+            1998,
+            3314,
+            2050
+          ],
+          "confidence": 0.99621,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": ""
+    },
+    {
+      "key": "sleeve_actions_original",
+      "label": "袖片收放工艺原文",
+      "value": "7 + 1 + 23；8 + 1 + 6；3 - 1坑 - 14-；2-1坑-22-",
+      "evidence": [
+        {
+          "text": "7 + 1 + 23",
+          "box": [
+            2751,
+            1721,
+            2946,
+            1769
+          ],
+          "confidence": 0.9895,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "8 + 1 + 6",
+          "box": [
+            2751,
+            1669,
+            2931,
+            1718
+          ],
+          "confidence": 0.93734,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3 - 1坑 - 14-",
+          "box": [
+            2750,
+            1454,
+            2984,
+            1508
+          ],
+          "confidence": 0.86876,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "2-1坑-22-",
+          "box": [
+            2748,
+            1400,
+            2981,
+            1458
+          ],
+          "confidence": 0.95794,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "纸面从下向上，保留原文、单位和括注。"
+    },
+    {
+      "key": "sleeve_rib_original",
+      "label": "袖片下摆/袖口纸面原文",
+      "value": "袖咀：1x1珠地1条毛38转",
+      "evidence": [
+        {
+          "text": "袖咀：1x1珠地1条毛38转",
+          "box": [
+            2735,
+            1945,
+            3314,
+            1996
+          ],
+          "confidence": 0.97022,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "纸面从下向上，保留原文、单位和括注。"
+    },
+    {
+      "key": "extra_cast_0",
+      "label": "领贴起针",
+      "value": "381",
+      "evidence": [
+        {
+          "text": "(1条)领贴：开381支面1支包",
+          "box": [
+            923,
+            729,
+            1511,
+            781
+          ],
+          "confidence": 0.98608,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "(1条)领贴：开381支面1支包"
+    },
+    {
+      "key": "needle_per_pit",
+      "label": "每坑折合针数（由纸上多片宽度验算）",
+      "value": "2",
+      "evidence": [
+        {
+          "text": "后幅：开273支面1支包圆筒1.5转",
+          "box": [
+            882,
+            2001,
+            1556,
+            2047
+          ],
+          "confidence": 0.99709,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "两边各套针4坑",
+          "box": [
+            945,
+            1746,
+            1259,
+            1799
+          ],
+          "confidence": 0.99934,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "2-1坑-4",
+          "box": [
+            944,
+            1641,
+            1149,
+            1695
+          ],
+          "confidence": 0.99967,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3-1坑-3",
+          "box": [
+            945,
+            1590,
+            1148,
+            1639
+          ],
+          "confidence": 0.99988,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "4- 1坑 - 10",
+          "box": [
+            944,
+            1536,
+            1179,
+            1588
+          ],
+          "confidence": 0.87978,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "193",
+          "box": [
+            717,
+            1264,
+            799,
+            1316
+          ],
+          "confidence": 0.99999,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "273",
+          "box": [
+            813,
+            1264,
+            898,
+            1316
+          ],
+          "confidence": 1.0,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "119",
+          "box": [
+            717,
+            1211,
+            799,
+            1265
+          ],
+          "confidence": 0.99999,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "189",
+          "box": [
+            816,
+            1211,
+            897,
+            1265
+          ],
+          "confidence": 0.99999,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "18",
+          "box": [
+            740,
+            1158,
+            802,
+            1210
+          ],
+          "confidence": 0.99999,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "97",
+          "box": [
+            816,
+            1158,
+            880,
+            1210
+          ],
+          "confidence": 1.0,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "前幅：开281支面1支包圆筒1.5转",
+          "box": [
+            1833,
+            1989,
+            2511,
+            2040
+          ],
+          "confidence": 0.99528,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "两边各套针4坑",
+          "box": [
+            1900,
+            1755,
+            2214,
+            1808
+          ],
+          "confidence": 0.99925,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "2-1坑-8",
+          "box": [
+            1899,
+            1650,
+            2116,
+            1703
+          ],
+          "confidence": 0.99976,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3-1坑-3(3坑边)",
+          "box": [
+            1897,
+            1596,
+            2295,
+            1654
+          ],
+          "confidence": 0.98717,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "4-1坑 - 8-",
+          "box": [
+            1900,
+            1548,
+            2111,
+            1595
+          ],
+          "confidence": 0.86717,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "193 281",
+          "box": [
+            1680,
+            1318,
+            1856,
+            1373
+          ],
+          "confidence": 0.99599,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "101 189",
+          "box": [
+            1681,
+            1267,
+            1862,
+            1322
+          ],
+          "confidence": 0.97612,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "36 97",
+          "box": [
+            1702,
+            1158,
+            1843,
+            1213
+          ],
+          "confidence": 0.9877,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "袖：开139支面1支包圆筒1.5",
+          "box": [
+            2735,
+            1998,
+            3314,
+            2050
+          ],
+          "confidence": 0.99621,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "两边各套针4坑",
+          "box": [
+            2753,
+            1561,
+            3066,
+            1614
+          ],
+          "confidence": 0.99973,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "3 - 1坑 - 14-",
+          "box": [
+            2750,
+            1454,
+            2984,
+            1508
+          ],
+          "confidence": 0.86876,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "2-1坑-22-",
+          "box": [
+            2748,
+            1400,
+            2981,
+            1458
+          ],
+          "confidence": 0.95794,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "209 197",
+          "box": [
+            2517,
+            1288,
+            2695,
+            1337
+          ],
+          "confidence": 0.98361,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "19 197",
+          "box": [
+            2540,
+            1234,
+            2701,
+            1289
+          ],
+          "confidence": 0.94499,
+          "origin": "整页OCR"
+        },
+        {
+          "text": "54 37",
+          "box": [
+            2541,
+            1128,
+            2680,
+            1182
+          ],
+          "confidence": 0.99276,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "待核",
+      "note": "按开针、平套、坑数与阶段净宽交叉算得。工艺师确认实际组织。"
+    },
+    {
+      "key": "back_bind_pits",
+      "label": "后片两侧各套的原始坑数",
+      "value": "4",
+      "evidence": [
+        {
+          "text": "两边各套针4坑",
+          "box": [
+            945,
+            1746,
+            1259,
+            1799
+          ],
+          "confidence": 0.99934,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "原纸单位为坑。"
+    },
+    {
+      "key": "back_edge_pits",
+      "label": "后片收边的原始坑数",
+      "value": "3",
+      "evidence": [
+        {
+          "text": "(3坑边)",
+          "box": [
+            1184,
+            1588,
+            1359,
+            1644
+          ],
+          "confidence": 0.99597,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "原纸括出的坑边数。"
+    },
+    {
+      "key": "front_bind_pits",
+      "label": "前片两侧各套的原始坑数",
+      "value": "4",
+      "evidence": [
+        {
+          "text": "两边各套针4坑",
+          "box": [
+            1900,
+            1755,
+            2214,
+            1808
+          ],
+          "confidence": 0.99925,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "原纸单位为坑。"
+    },
+    {
+      "key": "front_edge_pits",
+      "label": "前片收边的原始坑数",
+      "value": "3",
+      "evidence": [
+        {
+          "text": "3-1坑-3(3坑边)",
+          "box": [
+            1897,
+            1596,
+            2295,
+            1654
+          ],
+          "confidence": 0.98717,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "原纸括出的坑边数。"
+    },
+    {
+      "key": "sleeve_bind_pits",
+      "label": "袖片两侧各套的原始坑数",
+      "value": "4",
+      "evidence": [
+        {
+          "text": "两边各套针4坑",
+          "box": [
+            2753,
+            1561,
+            3066,
+            1614
+          ],
+          "confidence": 0.99973,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "原纸单位为坑。"
+    },
+    {
+      "key": "sleeve_edge_pits",
+      "label": "袖片收边的原始坑数",
+      "value": "3",
+      "evidence": [
+        {
+          "text": "(3坑边)",
+          "box": [
+            2984,
+            1422,
+            3171,
+            1490
+          ],
+          "confidence": 0.99548,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "原纸括出的坑边数。"
+    },
+    {
+      "key": "back_cast_wrap",
+      "label": "后片包针排列",
+      "value": "面1支包",
+      "evidence": [
+        {
+          "text": "后幅：开273支面1支包圆筒1.5转",
+          "box": [
+            882,
+            2001,
+            1556,
+            2047
+          ],
+          "confidence": 0.99709,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "只取本部位开针原文；未标时保留原生模板默认。"
+    },
+    {
+      "key": "front_cast_wrap",
+      "label": "前片包针排列",
+      "value": "面1支包",
+      "evidence": [
+        {
+          "text": "前幅：开281支面1支包圆筒1.5转",
+          "box": [
+            1833,
+            1989,
+            2511,
+            2040
+          ],
+          "confidence": 0.99528,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "只取本部位开针原文；未标时保留原生模板默认。"
+    },
+    {
+      "key": "sleeve_cast_wrap",
+      "label": "袖片包针排列",
+      "value": "面1支包",
+      "evidence": [
+        {
+          "text": "袖：开139支面1支包圆筒1.5",
+          "box": [
+            2735,
+            1998,
+            3314,
+            2050
+          ],
+          "confidence": 0.99621,
+          "origin": "整页OCR"
+        }
+      ],
+      "status": "候选",
+      "note": "只取本部位开针原文；未标时保留原生模板默认。"
+    }
+  ],
+  "修订历史": [
+    {
+      "time": "2026-12-02T13:38:20+08:00",
+      "fields": {},
+      "previous_profile": null,
+      "profile": "h3_12g52_trial"
+    }
+  ],
+  "出样方式": "outline",
+  "范围": "素组织外轮廓试制。使用普通1×1起口和单边大身；保留前领轮廓。珠地循环、单扒收和真实起底须另制。"
+}

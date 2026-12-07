@@ -1,0 +1,16 @@
+{
+  "status": "中止",
+  "selected": [
+    "前片_309针_273转_肩领同步待核.CXC",
+    "后片_299针_271转_肩领同步待核.CXC",
+    "袖片_163针_246转至袖山顶47针.CXC"
+  ],
+  "saved": [],
+  "executable": "E:\\HENGQIANG\\HQPDS16\\HxPDS.exe",
+  "exe_sha256": "1e00fa52ac9060aeba3d215d297c5a5a9d3f3af1dfa2113d58397697fa669de1",
+  "pid": 31328,
+  "hwnd": "0xc0bd0",
+  "launched": false,
+  "current_piece": "前片",
+  "error": "等候「加载菜单或工艺单文件窗口」超时。工艺单 [起底板 / 加丝 / 大身对称 / 领子对称 / 保留花样 / 保留引塔夏 / 保留功能线 / 保留度目图 / 保留IC/IJ色码 / 圆领底拆行 / V领拆行 / V领引塔夏]"
+}

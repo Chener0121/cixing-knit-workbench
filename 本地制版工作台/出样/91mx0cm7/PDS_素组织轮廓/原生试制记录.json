@@ -1,0 +1,86 @@
+{
+  "profile_key": "h3_12g52_trial",
+  "profile_label": "恒强 H3 · 12 针/寸 · 52 英寸 · 三系统无起底板（数字试制）",
+  "completed": true,
+  "files": [
+    {
+      "part": "front",
+      "name": "前片_素组织轮廓_数字试制.pds",
+      "path": "C:\\Users\\0616\\Documents\\慈星制版试制\\本地制版工作台\\出样\\91mx0cm7\\PDS_素组织轮廓\\前片_素组织轮廓_数字试制.pds",
+      "fabric_mode": "outline",
+      "bytes": 505344,
+      "sha256": "ee0c8a1196a04b62f04a2759fa61b0395a658baf7a57a474dea5778e006df6bb",
+      "cxc_sha256": "03ac0c4cba505d5505b64d50c0f29c283899e6994d66931f763b1682cdcda137",
+      "embedded_recipe_bytes": 15726,
+      "embedded_recipe_sha256": "03ac0c4cba505d5505b64d50c0f29c283899e6994d66931f763b1682cdcda137",
+      "embedded_recipe_verified": true,
+      "knit_sha256": "1b419b72ccca56f5c3ac59b8dc72b160996440808e1199abcbd833932f3384d2",
+      "function_sha256": "227f2a64b0c032c101f02928c77a9d25917dc48385345e46298c3cb9fb1d00a1",
+      "closed_verified": true,
+      "needles": 281,
+      "turns": 38.0,
+      "body_turns": 312.0,
+      "source_rows": 911,
+      "source_cells": 200633,
+      "max_span": 282,
+      "machine": {
+        "针床英寸": 52,
+        "针号": 12,
+        "系统数": 3
+      }
+    },
+    {
+      "part": "back",
+      "name": "后片_素组织轮廓_数字试制.pds",
+      "path": "C:\\Users\\0616\\Documents\\慈星制版试制\\本地制版工作台\\出样\\91mx0cm7\\PDS_素组织轮廓\\后片_素组织轮廓_数字试制.pds",
+      "fabric_mode": "outline",
+      "bytes": 509440,
+      "sha256": "dd72bb2c3de559fc2b122c31d32cfb4d1abf6d54deabff9c08067d45a33f11f5",
+      "cxc_sha256": "28df59e7931e90c0a853666215911ec03722307d1995fa9a1965d365d3e62016",
+      "embedded_recipe_bytes": 15726,
+      "embedded_recipe_sha256": "28df59e7931e90c0a853666215911ec03722307d1995fa9a1965d365d3e62016",
+      "embedded_recipe_verified": true,
+      "knit_sha256": "deae59541915ee2c6c1f593f5cc42effc70d4326e601ea0c3f3992c4dcc309cb",
+      "function_sha256": "e5ba0388a7f4bc39a490d5c0b12049f7a04111f202db4ea5b2c7c6574f43aff1",
+      "closed_verified": true,
+      "needles": 273,
+      "turns": 38.0,
+      "body_turns": 330.0,
+      "source_rows": 876,
+      "source_cells": 207620,
+      "max_span": 274,
+      "machine": {
+        "针床英寸": 52,
+        "针号": 12,
+        "系统数": 3
+      }
+    },
+    {
+      "part": "sleeve",
+      "name": "袖片_素组织轮廓_数字试制.pds",
+      "path": "C:\\Users\\0616\\Documents\\慈星制版试制\\本地制版工作台\\出样\\91mx0cm7\\PDS_素组织轮廓\\袖片_素组织轮廓_数字试制.pds",
+      "fabric_mode": "outline",
+      "bytes": 411648,
+      "sha256": "6d1d7df01ed03e794e96ddccd30cb6dee9cbb7d2feb3e33c6819d1f91ffd81a8",
+      "cxc_sha256": "0ac43f25db5cabc2a92f6e06319c1a4155a964e7b52dbaa26dfa1daf2729fe75",
+      "embedded_recipe_bytes": 15726,
+      "embedded_recipe_sha256": "0ac43f25db5cabc2a92f6e06319c1a4155a964e7b52dbaa26dfa1daf2729fe75",
+      "embedded_recipe_verified": true,
+      "knit_sha256": "7b27e84437cb850f031309f29d117aaa3d7f6283058de9168aca1692828c46ff",
+      "function_sha256": "4c7206dae4d77d86183baaab8ddfbc4cb623b846cf5408a433fdec0cbabee822",
+      "closed_verified": true,
+      "needles": 139,
+      "turns": 38.0,
+      "body_turns": 367.0,
+      "source_rows": 952,
+      "source_cells": 125927,
+      "max_span": 198,
+      "machine": {
+        "针床英寸": 52,
+        "针号": 12,
+        "系统数": 3
+      }
+    }
+  ],
+  "scope": "素组织三片轮廓数字试制；珠地、单扒收等原单组织及上机工艺待制版师实现。"
+}
